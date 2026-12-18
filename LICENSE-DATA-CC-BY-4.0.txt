@@ -1,0 +1,19 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0) — Data, Manuscript & Figures
+
+Copyright (c) 2026 Andrés Ramírez Martín (Independent Researcher, Spain)
+
+All non-software research artifacts in this repository—specifically:
+  - catalogs/*.fasta and catalogs/*.tsv (verified DNA barcode catalogs)
+  - records_free/*.json (verified barcode set witnesses)
+  - data/*.json (summary validation and simulation outputs)
+  - paper/manuscript.tex, paper/manuscript.pdf, and paper/figures/* (manuscript and figures)
+
+are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code files (src/*.cu, scripts/*.py, Makefile) are separately licensed
+under the Apache License 2.0 (see LICENSE).
+
+Note: Baseline reference files under data/free_baselines/ originate from
+Hawkins et al., PNAS 115(27): E6217-E6226 (2018) (https://github.com/hawkjo/freebarcodes)
+and are retained solely for exact, reproducible benchmarking.

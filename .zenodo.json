@@ -1,0 +1,29 @@
+{
+  "title": "Volume-Aware GPU Set-Packing for Indel-Correcting and Bidirectional Nanopore DNA Sequencing Barcodes",
+  "description": "Improved drop-in FREE error-correcting DNA sequencing barcode catalogs (n=8,9,10; e=1,2) exceeding Hawkins et al. (PNAS 2018) by +3.2% to +28.6%, six bidirectional Nanopore reverse-complement-safe catalogs, CUDA set-packing solver, independent exact verifiers, thermodynamic profiling, and preprint manuscript.",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Ramírez Martín, Andrés",
+      "affiliation": "Independent Researcher, Spain"
+    }
+  ],
+  "keywords": [
+    "DNA barcodes",
+    "FREE divergence",
+    "indel correction",
+    "Oxford Nanopore",
+    "Illumina sequencing",
+    "set packing",
+    "CUDA",
+    "bioinformatics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/anramir/free-barcodes-gpu",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

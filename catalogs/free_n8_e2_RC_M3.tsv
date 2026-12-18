@@ -1,0 +1,4 @@
+barcode_id	sequence	length	gc_count	gc_pct	sphere_size	min_free_div_in_set	rc_safe	verified
+BC_8_2_RC_0001	CCGCTAAT	8	4	50.0	1231	5	1	EXACT_SPHERE_VERIFIED
+BC_8_2_RC_0002	GTGGTTGT	8	4	50.0	1183	5	1	EXACT_SPHERE_VERIFIED
+BC_8_2_RC_0003	TTCCTTCC	8	4	50.0	1010	5	1	EXACT_SPHERE_VERIFIED

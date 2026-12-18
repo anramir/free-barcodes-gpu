@@ -1,0 +1,536 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,margin=21.5mm,top=21mm,bottom=21mm,headheight=22pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=accentblue,citecolor=accentblue,urlcolor=accentblue]{hyperref}
+
+% Harmonious editorial palette matching figures
+\definecolor{accentblue}{HTML}{005F9E}
+\definecolor{accentteal}{HTML}{008B72}
+\definecolor{charcoal}{HTML}{1F2933}
+\definecolor{mutedgray}{HTML}{52606D}
+\definecolor{softbg}{HTML}{F4F7FA}
+
+% Clean section typography
+\titleformat{\section}{\large\bfseries\color{accentblue}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{charcoal}}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\small\bfseries\itshape\color{charcoal}}{\thesubsubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.5ex plus 0.4ex minus 0.2ex}{0.7ex plus 0.2ex}
+\titlespacing*{\subsection}{0pt}{1.1ex plus 0.3ex minus 0.2ex}{0.45ex plus 0.1ex}
+
+% Header / Footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{mutedgray}Volume-Aware GPU Set-Packing for FREE DNA Sequencing Barcodes}
+\fancyhead[R]{\footnotesize\color{mutedgray}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{accentblue!35}\leaders\hrule height \headrulewidth\hfill}}
+
+% Captions
+\captionsetup{font=small,labelfont={bf,color=charcoal},labelsep=period,skip=5pt}
+
+% Theorem environments
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+% Custom macros
+\newcommand{\FREE}{\mathrm{FREE}}
+\newcommand{\dfree}{d_{\FREE}}
+\newcommand{\Sfree}{S_{\FREE}}
+\newcommand{\Sbar}{\widetilde{S}}
+\newcommand{\Un}{\mathcal{U}(n)}
+\newcommand{\rc}[1]{\overline{#1}}
+\newcommand{\Tm}{T_m}
+
+% Slightly relaxed spacing for crisp zero-overfull layout
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{0.18ex plus 0.08ex}
+\emergencystretch=2.2em
+
+\begin{document}
+
+% Title Block
+\thispagestyle{plain}
+\begin{center}
+  {\LARGE\bfseries\color{charcoal} Volume-Aware GPU Set-Packing for Indel-Correcting\\[0.15em]
+  and Bidirectional Nanopore DNA Sequencing Barcodes\par}
+  \vspace{0.9em}
+  {\large Andr\'es Ram\'irez Mart\'in\par}
+  \vspace{0.3em}
+  {\small\color{mutedgray} Independent Researcher, Spain \;\textbar\; \href{mailto:andresrm88@gmail.com}{andresrm88@gmail.com}\par}
+  \vspace{0.25em}
+  {\footnotesize\color{mutedgray} December 2026 \;\textbar\; Preprint \;\textbar\; Target subject area: \textit{Sequence analysis / Computational genomics}\par}
+\end{center}
+
+\vspace{0.5em}
+\noindent\fcolorbox{accentblue!25}{softbg}{%
+\begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+\vspace{0.4em}
+\noindent\textbf{\color{accentblue}Abstract}\par\vspace{0.25em}
+\small
+Multiplexed high-throughput sequencing relies on short DNA barcodes capable of correcting substitutions, insertions, and deletions (indels) while satisfying biochemical synthesis and sequencing constraints. The widely used FREE barcode catalogs introduced by Hawkins \textit{et al.} (\textit{PNAS}, 2018) guarantee exact correction of up to $e$ prefix edits via disjoint decoding spheres under the asymmetric FREE divergence, yet were constructed using lexicographic greedy selection that ignores decoding-sphere volume heterogeneity. Here we show that valid barcode candidates exhibit substantial dispersion in decoding-sphere size (up to $1.6\times$ for $e=2$), and formulate barcode design as a volume-aware set-packing problem solved with multi-island GPU local search combining smallest-sphere-first weighting, exact 1-for-2 upgrades, plateau tabu replacement, and ruin-and-recreate perturbations. Across all six parameter regimes ($n \in \{8,9,10\}$, $e \in \{1,2\}$), our catalogs strictly exceed the PNAS 2018 baselines by $+3.2\%$ to $+28.6\%$ (e.g., $7 \to 9$ at $n=8,e=2$; $554 \to 625$ at $n=9,e=1$; $1903 \to 2023$ at $n=10,e=1$), lowering mean sphere volume in five of six sets by $1.2\%$--$4.8\%$ while preserving drop-in \texttt{free\_divergence} prefix decoding, GC balance, and nearest-neighbor melting-temperature ($\Tm$) uniformity. We also release six bidirectional reverse-complement-safe catalogs (up to $M=700$ at $n=10,e=1$ and $M=42$ at $n=12,e=2$) validated under synthetic Illumina and Nanopore R10.4.1 error profiles.
+
+\vspace{0.35em}
+\noindent\textbf{\color{accentblue}Availability:} Verified barcode catalogs (FASTA/TSV), GPU solver source, exact compatibility and thermodynamic validation scripts, and Monte Carlo simulation code are available at \url{https://github.com/anramir/free-barcodes-gpu} (Zenodo archive prepared for release v1.0.0; Apache-2.0 for code, CC-BY-4.0 for data and manuscript).
+\vspace{0.35em}
+\end{minipage}%
+}
+
+\vspace{0.8em}
+
+% =============================================================================
+\section{Introduction}
+% =============================================================================
+
+Sample multiplexing via short synthetic oligonucleotide barcodes underpins modern high-throughput sequencing, enabling hundreds to thousands of libraries to share a single flow cell while lowering per-sample cost \citep{hamady2008,kircher2012}. Early error-correcting barcode schemes relied on Hamming codes designed exclusively for base substitutions \citep{hamady2008,krishnan2011,bystrykh2012}. However, both oligonucleotide synthesis and sequencing platforms generate insertions and deletions (indels) alongside substitutions, shifting the downstream read frame and confounding fixed-length Hamming decoders \citep{faircloth2012,buschmann2013}.
+
+Classical edit-distance codes following \citet{levenshtein1966} address indels over isolated strings, yet real sequencing reads concatenate each barcode directly to an unknown genomic or adapter flank. Consequently, deletions inside a barcode pull leading flanking bases into the observed length-$n$ prefix, whereas insertions push trailing barcode bases past position $n$. To handle this boundary coupling exactly, \citet{buschmann2013} introduced the Sequence-Levenshtein distance, and \citet{hawkins2018} developed the \emph{FREE divergence} framework, pairing exact prefix-edit decoding with biophysical screening rules that exclude extreme GC/AT compositions, homopolymer triplets, error-prone \texttt{GGC} motifs \citep{nakamura2011}, and short internal reverse-complement hairpins.
+
+Despite establishing an exact decoding model and releasing widely adopted reference catalogs, \citet{hawkins2018} constructed their published barcode sets using a Conway--Sloane lexicographic greedy closure \citep{conway1986}. Lexicographic ordering selects the first valid sequence whose decoding sphere does not intersect previously accepted spheres, ignoring two properties that govern achievable packing density:
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em,topsep=0.25em]
+  \item \textbf{Sphere-volume heterogeneity.} Because edit paths along the trailing boundary depend strongly on sequence composition (e.g., adjacent repeats collapse deletion paths into duplicate outputs, whereas diverse motifs yield distinct insertions), decoding spheres $S_{\FREE}(b,e)$ vary substantially in cardinality across the valid biophysical universe $\Un$. Lexicographic greedy selection makes no attempt to prioritize compact spheres.
+  \item \textbf{Absence of local exchange and perturbation moves.} Pure greedy closure cannot undo early sub-optimal commitments. In contrast, set-packing metaheuristics combining exact 1-for-2 swaps, plateau tabu search \citep{glover1989}, and ruin-and-recreate perturbations \citep{schrimpf2000} systematically tighten packing density.
+\end{enumerate}
+
+In parallel, long-read Oxford Nanopore workflows---whose R10.4 chemistry has brought single-read accuracy close to short-read levels \citep{sereika2022}---frequently sequence double-stranded amplicons or native adapters from either strand, exposing barcodes in both forward and reverse-complement orientations. Standard single-orientation FREE catalogs do not forbid collisions between a barcode's decoding sphere and another barcode's reverse-complement decoding sphere, motivating explicitly \emph{bidirectional reverse-complement-safe} (RC-safe) catalogs complementary to learned signal-level demultiplexers such as Deepbinner \citep{wick2018}.
+
+In this study, we make three contributions:
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em,topsep=0.25em]
+  \item We formulate indel-correcting and bidirectional RC-safe FREE barcode design as a volume-aware set-packing problem over exact decoding spheres, proving the link between mean sphere volume and packing density (Proposition~1).
+  \item We implement a parallel multi-island GPU solver (Algorithm~1) that exploits compact occupancy and XOR-owner tracking to execute smallest-sphere-first fills, exact 1-for-2 upgrades via two-pointer sphere merges, plateau tabu moves, and ruin-and-recreate drops.
+  \item We deliver 12 independently verified catalogs: six standard catalogs that strictly improve upon every \citet{hawkins2018} baseline for $n \in \{8,9,10\}$ and $e \in \{1,2\}$ by $+3.2\%$ to $+28.6\%$, and six bidirectional RC-safe catalogs spanning $n \in \{8,9,10,12\}$, validated for exact drop-in \texttt{free\_divergence} prefix decoding, SantaLucia (1998) $\Tm$ uniformity \citep{santalucia1998}, and 100{,}000-read Monte Carlo decoding performance.
+\end{enumerate}
+
+% =============================================================================
+\section{Mathematical Formulation}
+% =============================================================================
+
+Let $\Sigma = \{\mathrm{A},\mathrm{C},\mathrm{G},\mathrm{T}\}$ denote the DNA alphabet, with Watson--Crick complement $\mathrm{A}\leftrightarrow\mathrm{T}$, $\mathrm{C}\leftrightarrow\mathrm{G}$, and let $\rc{s}$ denote the reverse complement of a string $s \in \Sigma^n$.
+
+\subsection{Biophysical Candidate Universe}
+
+Following the exact filtering criteria of \citet{hawkins2018} (\texttt{seqiters.py}), a candidate barcode $s = s_0 s_1 \cdots s_{n-1} \in \Sigma^n$ belongs to the valid biophysical universe $\Un$ if and only if it satisfies all four constraints:
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.15em,topsep=0.2em]
+  \item \textbf{GC/AT balance:} Setting $g_{\max}(n) = \arg\min_{x \in \{0,\dots,n-1\}} \lvert x/n - 0.6 \rvert$, both the GC count and the AT count satisfy $\#_{\mathrm{GC}}(s) \le g_{\max}(n)$ and $\#_{\mathrm{AT}}(s) \le g_{\max}(n)$ (giving $g_{\max}=5$ for $n\in\{8,9\}$, $g_{\max}=6$ for $n=10$, and $g_{\max}=7$ for $n=12$).
+  \item \textbf{No homopolymer triplets:} $s_{p-2}s_{p-1}s_p \notin \{\mathrm{AAA},\mathrm{CCC},\mathrm{GGG},\mathrm{TTT}\}$ for all $2 \le p < n$.
+  \item \textbf{No \texttt{GGC} motif:} $s_{p-2}s_{p-1}s_p \neq \mathrm{GGC}$ for all $2 \le p < n$, suppressing sequence-specific Illumina phasing errors \citep{nakamura2011}.
+  \item \textbf{No internal 3-bp reverse-complement hairpins:} For every $2 \le p < n$ and every $0 \le i \le p - 5$, $s_{p-2}s_{p-1}s_p \neq \rc{s_i s_{i+1} s_{i+2}}$.
+\end{enumerate}
+Exact recursive enumeration yields $|\mathcal{U}(8)| = 31{,}248$, $|\mathcal{U}(9)| = 80{,}462$, $|\mathcal{U}(10)| = 360{,}994$, and $|\mathcal{U}(12)| = 3{,}976{,}720$.
+
+\subsection{FREE Divergence and Exact Decoding Spheres}
+
+\begin{definition}[FREE divergence {\citep{hawkins2018}}]
+For two strings $s, w \in \Sigma^n$, define the $(n+1)\times(n+1)$ dynamic-programming matrix $M$ by $M_{0,j} = j$, $M_{i,0} = i$ for $0 \le i,j \le n$, and:
+\begin{align}
+  M_{i,j} &= \min\!\bigl(M_{i-1,j-1} + \mathbf{1}[s_{i-1} \neq w_{j-1}],\; M_{i-1,j} + 1,\; M_{i,j-1} + 1\bigr), && 1 \le i,j \le n-1, \notag\\
+  M_{n,j} &= \min\!\bigl(M_{n-1,j-1} + \mathbf{1}[s_{n-1} \neq w_{j-1}],\; M_{n-1,j} + 1,\; M_{n,j-1}\bigr), && 1 \le j \le n-1, \notag\\
+  M_{i,n} &= \min\!\bigl(M_{i-1,n-1} + \mathbf{1}[s_{i-1} \neq w_{n-1}],\; M_{i-1,n},\; M_{i,n-1} + 1\bigr), && 1 \le i \le n-1, \notag\\
+  M_{n,n} &= \min\!\bigl(M_{n-1,n-1} + \mathbf{1}[s_{n-1} \neq w_{n-1}],\; M_{n-1,n},\; M_{n,n-1}\bigr).
+\end{align}
+The FREE divergence is $\dfree(s, w) = M_{n,n}$.
+\end{definition}
+
+The zero-cost horizontal transitions along row $n$ model arbitrary flanking bases pulled into the length-$n$ prefix after deletions, while zero-cost vertical transitions along column $n$ model trailing barcode bases truncated after insertions.
+
+\begin{definition}[Decoding sphere and exact correctness condition]
+For a barcode $b \in \Un$ and error budget $e \in \mathbb{Z}_{\ge 1}$, its exact decoding sphere in ambient prefix space $\Sigma^n$ is
+\begin{equation}
+  \Sfree(b, e) = \{\, w \in \Sigma^n : \dfree(b, w) \le e \,\}.
+\end{equation}
+A set $\mathcal{C} \subseteq \Un$ is a valid \emph{standard $e$-error-correcting FREE barcode catalog} if and only if its decoding spheres are pairwise disjoint:
+\begin{equation}\label{eq:std-disjoint}
+  \Sfree(b_i, e) \cap \Sfree(b_j, e) = \emptyset \qquad \forall\, b_i, b_j \in \mathcal{C},\; i \neq j.
+\end{equation}
+For bidirectional orientation-agnostic sequencing, define the union sphere $\Sbar(b, e) = \Sfree(b, e) \cup \Sfree(\rc{b}, e)$. A set $\mathcal{C} \subseteq \Un$ is \emph{bidirectional RC-safe} if and only if:
+\begin{equation}\label{eq:rc-disjoint}
+  \Sfree(b, e) \cap \Sfree(\rc{b}, e) = \emptyset \;\;\forall\, b \in \mathcal{C},
+  \qquad\text{and}\qquad
+  \Sbar(b_i, e) \cap \Sbar(b_j, e) = \emptyset \;\;\forall\, b_i \neq b_j \in \mathcal{C}.
+\end{equation}
+\end{definition}
+
+Because $\dfree$ allows free boundary completion and truncation, exact sphere disjointness \eqref{eq:std-disjoint} is both necessary and sufficient for unambiguous prefix decoding of any read suffering at most $e$ edits in the barcode region regardless of the downstream flanking sequence. Under \eqref{eq:rc-disjoint}, self-RC-clashing candidates are removed from $\Un$ prior to search, shrinking the feasible pool from $31{,}248$ to $8{,}056$ at $(n=8,e=2)$, $80{,}462$ to $53{,}626$ at $(n=9,e=2)$, $360{,}994$ to $270{,}242$ at $(n=10,e=2)$, $31{,}248$ to $30{,}498$ at $(n=8,e=1)$, and $360{,}994$ to $360{,}022$ at $(n=10,e=1)$.
+
+\subsection{Why Sphere-Volume Awareness Improves Packing Density}
+
+\begin{proposition}[Volume bound and sphere-size packing advantage]
+Let $\mathcal{C} \subseteq \Un$ be any valid $e$-error-correcting FREE barcode catalog of cardinality $M = |\mathcal{C}|$, and let $\bar{s}(\mathcal{C}) = \frac{1}{M}\sum_{b \in \mathcal{C}} |S(b)|$ denote the mean volume of its assigned spheres in $\Sigma^n$ (with $S(b) = \Sfree(b,e)$ in standard mode and $S(b) = \Sbar(b,e)$ in RC-safe mode). Then:
+\begin{equation}\label{eq:vol-bound}
+  M \le \left\lfloor \frac{4^n}{\bar{s}(\mathcal{C})} \right\rfloor.
+\end{equation}
+Moreover, if a packing achieves total covered ambient volume $V = \bigl|\bigcup_{b \in \mathcal{C}} S(b)\bigr| \le 4^n$ by disjoint spheres, then $M = V / \bar{s}(\mathcal{C})$; thus, between two packings attaining comparable covered volume $V$, reducing mean sphere volume by a factor $1 - \delta$ ($\delta > 0$) increases capacity by a factor $(1 - \delta)^{-1} \approx 1 + \delta$. Furthermore, for a candidate $u \in \Un$ and a uniformly sampled feasible barcode $v \sim \mathrm{Unif}(\Un)$, the conflict probability in the intersection graph $G = (\Un, E)$ (where $(u,v) \in E \iff S(u) \cap S(v) \neq \emptyset$) satisfies the union bound
+\begin{equation}\label{eq:union-bound}
+  \Pr_{v \sim \mathrm{Unif}(\Un)}\bigl[S(u) \cap S(v) \neq \emptyset\bigr]
+  \;\le\; \frac{1}{|\Un|} \sum_{w \in S(u)} \bigl|\{v \in \Un : w \in S(v)\}\bigr|,
+\end{equation}
+whose expectation over sphere elements scales linearly with $|S(u)|$ modulo local incidence density.
+\end{proposition}
+
+\begin{proof}[Proof sketch]
+By pairwise disjointness \eqref{eq:std-disjoint} or \eqref{eq:rc-disjoint}, the union of assigned decoding spheres has cardinality exactly $\sum_{b \in \mathcal{C}} |S(b)| = M \bar{s}(\mathcal{C}) \le |\Sigma^n| = 4^n$. Dividing by $\bar{s}(\mathcal{C})$ and taking the floor yields \eqref{eq:vol-bound}, and setting $V = M\bar{s}(\mathcal{C})$ gives $M = V/\bar{s}(\mathcal{C})$. For \eqref{eq:union-bound}, the event $S(u) \cap S(v) \neq \emptyset$ equals $\bigcup_{w \in S(u)} \{w \in S(v)\}$; applying the union bound over all $w \in S(u)$ gives $\Pr_v[S(u) \cap S(v) \neq \emptyset] \le \sum_{w \in S(u)} \Pr_v[w \in S(v)] = \frac{1}{|\Un|}\sum_{w \in S(u)} |\{v \in \Un : w \in S(v)\}|$. Thus, prioritizing candidates $u$ with smaller $|S(u)|$ directly reduces the number of summands in \eqref{eq:union-bound} and tends to preserve a larger feasible residual set $\Un \setminus N_G[u]$ during sequential greedy packing.
+\end{proof}
+
+\begin{remark}
+Because $\Un$ is discrete and spheres overlap irregularly, minimizing $\bar{s}(\mathcal{C})$ alone does not always guarantee maximum $M$: a slightly larger mean sphere size can still win in very sparse finite regimes if it improves geometric tessellation and raises total covered volume $V$. We observe this exact phenomenon at $(n=8, e=2)$ below, while all five remaining parameter regimes exhibit both lower $\bar{s}(\mathcal{C})$ and higher $M$.
+\end{remark}
+
+% =============================================================================
+\section{Methods}
+% =============================================================================
+
+\subsection{Exact Decoding-Sphere Enumeration}
+
+Rather than evaluating the $(n+1)\times(n+1)$ DP matrix against all $4^n$ words, we enumerate $\Sfree(b, e)$ exactly using a bounded-cost depth-first traversal over edit-graph states $(i, \ell, c, p)$, where $i \in \{0,\dots,n\}$ indexes the barcode $b$, $\ell \in \{0,\dots,n\}$ is the length of the generated output prefix $p$, and $c \le e$ is the accumulated edit cost. From state $(i, \ell, c, p)$:
+\begin{itemize}[leftmargin=1.5em,itemsep=0.12em,topsep=0.2em]
+  \item A \emph{match} advances $(i+1, \ell+1, c, p \cdot b_i)$ at zero cost.
+  \item If $c < e$, a \emph{deletion} advances $(i+1, \ell, c+1, p)$, each of the three \emph{substitutions} advances $(i+1, \ell+1, c+1, p \cdot a)$ ($a \neq b_i$), and each of the four \emph{insertions} advances $(i, \ell+1, c+1, p \cdot a)$.
+  \item Reaching $\ell = n$ emits $p$ immediately (free deletion of the suffix $b_i \cdots b_{n-1}$). Reaching $i = n$ emits all $4^{n-\ell}$ completions of $p$ (free flanking bases).
+\end{itemize}
+This traversal produces the exact set $\Sfree(b,e)$ (verified exhaustively against brute-force DP enumeration across all $4^6 = 4{,}096$ words for $(n=6,e=2)$ and all $4^7 = 16{,}384$ words for $(n=7,e=1)$). In RC-safe mode, we emit $\Sfree(b,e)$ and $\Sfree(\rc{b},e)$ and deduplicate them; candidates with a non-empty self-intersection are discarded immediately.
+
+\subsection{Multi-Island GPU Volume-Aware Set-Packing}
+
+For $n \le 10$, we precompute and sort the deduplicated decoding spheres for all feasible candidates $u \in \Un$ in parallel on 20 CPU cores into a compressed sparse row (CSR) table storing sphere offsets, 2-bit encoded words in $\Sigma^n$, and exact cardinalities $|S(u)|$. On our NVIDIA GB10 system, CSR construction requires 0.01--0.21\,s for $e=1$ and 0.10--4.96\,s for $e=2$ (0.17--3.29\,s standard; 0.10--4.96\,s RC-safe; largest CSR: 4.89\,GB for RC-safe $n=10, e=2$).
+
+We map independent search islands onto CUDA thread blocks (256 threads per block; 24--64 concurrent islands depending on the per-island state footprint of $6 \cdot 4^n + |\Un|$ bytes). Each island maintains two flat arrays over ambient prefix space $\Sigma^n$:
+\begin{itemize}[leftmargin=1.5em,itemsep=0.12em,topsep=0.2em]
+  \item An \emph{occupancy count} $\mathrm{occ}[w] \in \mathbb{Z}_{\ge 0}$, recording how many currently selected barcodes cover prefix $w$. Feasibility holds identically iff $\mathrm{occ}[w] \le 1$ for all $w \in \Sigma^n$.
+  \item An \emph{XOR-owner signature} $\mathrm{xor}[w] = \bigoplus_{u \in \mathcal{C} : w \in S(u)} u$. Whenever $\mathrm{occ}[w] = 1$, $\mathrm{xor}[w]$ equals the exact unique owning barcode identifier in $O(1)$ time without storing per-word lists.
+\end{itemize}
+Scanning a candidate $u$'s sphere immediately classifies $u$ as \emph{free} ($\max_{w\in S(u)} \mathrm{occ}[w] = 0$), \emph{1-blocked} (all occupied words share a single unique owner $v = \mathrm{xor}[w]$ with $\mathrm{occ}[w]=1$), or \emph{multi-blocked}.
+
+\begin{algorithm}[t]
+\caption{Volume-Aware Multi-Island GPU Set-Packing for FREE Barcodes}
+\label{alg:gpu-pack}
+\small
+\begin{algorithmic}[1]
+\Require Feasible universe $\Un$, sorted CSR spheres $\{S(u)\}_{u \in \Un}$, volumes $s(u) = |S(u)|$, islands $B$, iterations $T$, ruin period $R$, sample size $K$
+\Ensure Verified disjoint barcode catalog $\mathcal{C}^* \subseteq \Un$ maximizing $|\mathcal{C}^*|$
+\ForAll{island $b \in \{1,\dots,B\}$ in parallel (one CUDA block of 256 threads)}
+  \State Initialize $\mathcal{C} \leftarrow \emptyset$, $\mathrm{occ}[w] \leftarrow 0$, $\mathrm{xor}[w] \leftarrow 0$ for all $w \in \Sigma^n$, tabu ring $\mathcal{T} \leftarrow \emptyset$
+  \State $\mathcal{C} \leftarrow \textsc{SmallestSphereFill}(\mathcal{C})$ \Comment{Key: $(s(u) \ll 16) \mid \text{rand}_{16}$}
+  \State $\mathcal{C}_{\mathrm{best}} \leftarrow \mathcal{C}$
+  \For{$t = 1$ to $T$}
+    \State Scan $\Un$ (full scan if $|\Un| \le 40{,}000$ and $e=1$; else $K$ random draws) to classify candidates
+    \If{any free candidate $u$ is found}
+      \State $\mathcal{C} \leftarrow \textsc{SmallestSphereFill}(\mathcal{C})$
+    \Else
+      \State Collect up to 256 1-blocked pairs $(u, \mathrm{owner}(u))$ into pool $\mathcal{P}$
+      \If{$\exists\, (u_i, v), (u_j, v) \in \mathcal{P}$ with $u_i \neq u_j$ and $S(u_i) \cap S(u_j) = \emptyset$} \Comment{2-ptr sorted merge}
+        \State Replace $v$ by $\{u_i, u_j\}$ (incremental $\mathrm{occ}/\mathrm{xor}$ update); $\mathcal{C} \leftarrow \textsc{SmallestSphereFill}(\mathcal{C})$
+      \ElsIf{$t \equiv 0 \pmod{R}$ and $|\mathcal{C}| \ge 4$} \Comment{Ruin-and-recreate \citep{schrimpf2000}}
+        \State Remove $k \sim \mathrm{Unif}\{2,3,4,5\}$ random barcodes from $\mathcal{C}$; $\mathcal{C} \leftarrow \textsc{SmallestSphereFill}(\mathcal{C})$
+      \ElsIf{$\mathcal{P} \neq \emptyset$} \Comment{Volume-biased plateau tabu move \citep{glover1989}}
+        \State Sample 24 entries from $\mathcal{P}$, preferring non-tabu $u \notin \mathcal{T}$ minimizing $s(u) + \text{rand}_7$
+        \State Record $v = \mathrm{owner}(u)$ in $\mathcal{T}$; replace $v$ by $u$; $\mathcal{C} \leftarrow \textsc{SmallestSphereFill}(\mathcal{C})$
+      \EndIf
+    \EndIf
+    \If{$|\mathcal{C}| > |\mathcal{C}_{\mathrm{best}}|$} $\mathcal{C}_{\mathrm{best}} \leftarrow \mathcal{C}$ \EndIf
+  \EndFor
+\EndFor
+\State \Return $\arg\max_b |\mathcal{C}^*_{\mathrm{best}}(b)|$ after independent exact CPU sphere verification
+\end{algorithmic}
+\end{algorithm}
+
+Algorithm~\ref{alg:gpu-pack} summarizes each epoch. Every new best candidate reported by any GPU island is immediately audited on the CPU using an independent exact sphere-collision checker before archiving. For $n = 12, e = 2$ (where $|\mathcal{U}(12)| \approx 4.0\times 10^6$ makes a full CSR table exceed memory), we use a 20-core multi-threaded on-the-fly CPU fallback maintaining per-thread $\mathrm{occ}/\mathrm{xor}$ arrays without precomputed CSR storage, which successfully generated the RC-safe catalog at $(n=12, e=2)$ but lagged the PNAS 2018 standard baselines at $n \in \{11,12\}, e=2$ (discussed in Section~\ref{sec:limitations}).
+
+\subsection{External Compatibility, Thermodynamics, and Monte Carlo Validation}
+
+To establish strict drop-in usability and biophysical equivalence, we built an independent validation suite evaluating all 12 exported catalogs alongside the official \citet{hawkins2018} baselines:
+\begin{itemize}[leftmargin=1.5em,itemsep=0.15em,topsep=0.2em]
+  \item \textbf{Exact \texttt{free\_divergence} prefix-identification compatibility.} For each catalog, we generated 100--500 synthetic reads by introducing $k \in \{0,\dots,e\}$ random edits (substitutions, insertions, deletions) into a barcode (or its reverse complement with probability 0.5 in RC-safe mode), appending 12 random flanking bases, slicing the observed length-$n$ prefix, and scanning \emph{every} barcode in the catalog with the exact DP $\dfree$ matrix. A trial passes only if the true barcode is the unique hit ($\dfree \le e$).
+  \item \textbf{Nearest-neighbor melting temperature ($\Tm$).} We computed duplex melting temperatures using the unified nearest-neighbor enthalpy ($\Delta H^\circ$), entropy ($\Delta S^\circ$), terminal initiation, self-complementary symmetry, and monovalent cation salt-correction parameters of \citet{santalucia1998} (Table~1 and Eq.~8) at $[\mathrm{Na}^+] = 50$\,mM and total strand concentration $C_T = 250$\,nM.
+  \item \textbf{Monte Carlo sequencing simulations.} Using exact $O(1)$ lookup tables over precomputed spheres, we decoded $100{,}000$ simulated reads per catalog and error regime across three profiles: (i) \emph{bounded} ($k \sim \mathrm{Unif}\{0,\dots,e\}$ random edits), (ii) \emph{Illumina-like} ($p_{\mathrm{sub}}=0.003$, $p_{\mathrm{ins}}=p_{\mathrm{del}}=0.0002$), and (iii) \emph{Nanopore R10.4.1-like} ($p_{\mathrm{sub}}=0.008$, $p_{\mathrm{ins}}=0.006$, $p_{\mathrm{del}}=0.010$), each padded with 3 random flanking bases so deletions reveal realistic downstream sequence.
+\end{itemize}
+
+% =============================================================================
+\section{Results}
+% =============================================================================
+
+\subsection{Decoding-Sphere Heterogeneity Drives Packing Gains}
+
+Empirical profiling of the biophysical universe $\Un$ reveals substantial dispersion in decoding-sphere volume (Figure~\ref{fig1:sphere}). For $e=1$, valid spheres span $[54, 72]$ at $n=8$ (mean $66.47$, SD $3.43$), $[64, 82]$ at $n=9$ (mean $75.94$, SD $3.93$), and $[70, 92]$ at $n=10$ (mean $84.98$, SD $4.09$) across random samples of $k=600$ valid words. For $e=2$, heterogeneity widens sharply: $[1010, 1609]$ at $n=8$ ($1.59\times$ ratio; mean $1354.40$, SD $121.11$; $k=600$), $[1415, 2167]$ at $n=9$ ($1.53\times$; mean $1841.64$, SD $161.37$; $k=600$), and $[1910, 2803]$ at $n=10$ ($1.47\times$; mean $2374.74$, SD $194.32$; $k=250$).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig1_method_overview.pdf}
+  \caption{Empirical decoding-sphere volume distributions $|S_{\FREE}(b,e)|$ comparing random samples of the valid biophysical universe $\Un$, the \citet{hawkins2018} lexicographic greedy baselines (PNAS 2018), and our volume-aware GPU packings. Vertical dotted lines mark catalog means. \textbf{A.} At $(n=9, e=1)$, prioritizing compact spheres shifts the distribution leftward (mean $74.97 \to 73.98$) while raising capacity from $554$ to $625$ ($+12.8\%$). \textbf{B.} At $(n=10, e=2)$, the mean volume drops by $4.8\%$ ($2268.65 \to 2159.62$), enabling $32$ disjoint barcodes to fit inside a smaller total ambient volume than the $31$-barcode baseline ($69{,}108$ vs.\ $70{,}328$ words).}
+  \label{fig1:sphere}
+\end{figure}
+
+Table~\ref{tab:standard} summarizes all six standard parameter regimes where GPU CSR search completed in under 90\,s on a single NVIDIA GB10. Our volume-aware catalogs strictly exceed every published \citet{hawkins2018} baseline by $+3.23\%$ to $+28.57\%$, increasing multiplexing capacity from $213 \to 243$ ($n=8,e=1$), $554 \to 625$ ($n=9,e=1$), $1903 \to 2023$ ($n=10,e=1$), $7 \to 9$ ($n=8,e=2$), $12 \to 15$ ($n=9,e=2$), and $31 \to 32$ ($n=10,e=2$).
+
+\begin{table}[!htbp]
+\centering
+\caption{Standard FREE error-correcting barcode catalogs compared with the official \citet{hawkins2018} (PNAS 2018) baselines across $(n \in \{8,9,10\}, e \in \{1,2\})$. Universe sample mean sphere volume $\bar{s}_{\mathcal{U}}$ ($k=600$ for all regimes except $k=250$ at $n=10,e=2$), catalog mean sphere volume $\bar{s}$, total occupied ambient volume $V$ (percentage of $4^n$), and wall-clock time to reach best $M$ on NVIDIA GB10 are shown.}
+\label{tab:standard}
+\footnotesize
+\setlength{\tabcolsep}{2.9pt}
+\begin{tabular}{@{}ccrrrrrrrrrr@{}}
+\toprule
+& & & \multicolumn{2}{c}{PNAS 2018} & \multicolumn{3}{c}{Ours (GPU)} & & \multicolumn{2}{c}{Ambient vol.\ $V$ (\%)} & \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-8}\cmidrule(lr){10-11}
+$(n,e)$ & $|\Un|$ & $\bar{s}_{\mathcal{U}}$ & $M_0$ & $\bar{s}_0$ & $M$ & $\bar{s}$ & $\Delta\bar{s}$ & Gain & PNAS 2018 & Ours & $t$ (s) \\
+\midrule
+$(8,1)$  &  31{,}248 &   66.47 &   213 &   65.53 &   243 &   64.53 & $-1.5\%$ & $+14.1\%$ & 13{,}958 (21.3) & 15{,}681 (23.9) & 10.3 \\
+$(9,1)$  &  80{,}462 &   75.94 &   554 &   74.97 &   625 &   73.98 & $-1.3\%$ & $+12.8\%$ & 41{,}531 (15.8) & 46{,}236 (17.6) & 59.5 \\
+$(10,1)$ & 360{,}994 &   84.98 & 1{,}903 &   84.25 & 2{,}023 &   83.27 & $-1.2\%$ & $+6.3\%$  & 160{,}326 (15.3) & 168{,}453 (16.1) & 87.7 \\
+$(8,2)$  &  31{,}248 & 1354.40 &     7 & 1178.14 &     9 & 1199.22 & $+1.8\%$ & $+28.6\%$ &  8{,}247 (12.6) & 10{,}793 (16.5) &  8.5 \\
+$(9,2)$  &  80{,}462 & 1841.64 &    12 & 1744.17 &    15 & 1676.13 & $-3.9\%$ & $+25.0\%$ & 20{,}930  (8.0) & 25{,}142  (9.6) &  8.3 \\
+$(10,2)$ & 360{,}994 & 2374.74 &    31 & 2268.65 &    32 & 2159.62 & $-4.8\%$ & $+3.2\%$  & 70{,}328  (6.7) & 69{,}108  (6.6) & 22.6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig2:gains} highlights the mechanism predicted by Proposition~1. In five of six regimes, our catalogs achieve a strictly lower mean decoding-sphere volume than the lexicographic baseline ($\Delta\bar{s}$ from $-1.16\%$ to $-4.81\%$). Most strikingly, at $(n=10, e=2)$ our 32-barcode catalog occupies \emph{fewer} total ambient words than the 31-barcode baseline ($69{,}108$ vs.\ $70{,}328$ words, a reduction of $1{,}220$ words). At $(n=8, e=2)$, the discrete finite-set packing exception occurs: both sets remain well below the universe mean ($1354.4$), yet expanding from $M=7$ to $M=9$ raises mean sphere volume slightly ($1178.14 \to 1199.22$, $+1.79\%$) while increasing total occupied space from $12.6\%$ to $16.5\%$ of $\Sigma^8$. Packing efficiency relative to the trivial volume upper bound $M_{\mathrm{vol}} = \lfloor 4^n / \bar{s} \rfloor$ rises from $21.3\% \to 23.9\%$ at $(8,1)$, $15.8\% \to 17.6\%$ at $(9,1)$, $15.3\% \to 16.1\%$ at $(10,1)$, $12.7\% \to 16.7\%$ at $(8,2)$, and $8.0\% \to 9.6\%$ at $(9,2)$, while remaining virtually tied at $(10,2)$ ($6.7\% \to 6.6\%$ because the lower $\bar{s}$ raises $M_{\mathrm{vol}}$ from $462$ to $485$).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig2_capacity_and_volume.pdf}
+  \caption{\textbf{A.} Relative multiplexing capacity gains over the \citet{hawkins2018} baselines across all six standard $(n,e)$ parameter regimes, with exact $M_0 \to M$ transitions beneath each bar. \textbf{B.} Corresponding percentage shift in mean decoding-sphere volume $\bar{s}$. Five of six sets achieve smaller mean spheres ($-1.2\%$ to $-4.8\%$); at $(n=8, e=2)$, increasing $M$ from $7$ to $9$ incurs a modest $+1.8\%$ shift while expanding total covered volume from $12.6\%$ to $16.5\%$ of $\Sigma^8$.}
+  \label{fig2:gains}
+\end{figure}
+
+\subsection{Bidirectional RC-Safe Catalogs for Orientation-Agnostic Sequencing}
+
+Applying the bidirectional condition \eqref{eq:rc-disjoint} produces six verified RC-safe catalogs suitable for double-stranded library preparation and long-read Nanopore sequencing (Table~\ref{tab:rc} and Figure~\ref{fig3:bio}C). Because each codeword reserves two disjoint spheres ($\Sfree(b,e)$ and $\Sfree(\rc{b},e)$), union sphere volumes approximately double relative to standard catalogs, yielding $M=86$ at $(8,1)$, $M=700$ at $(10,1)$, $M=3$ at $(8,2)$, $M=6$ at $(9,2)$, $M=11$ at $(10,2)$, and $M=42$ at $(12,2)$ (computed via the 20-core exact on-the-fly CPU engine in 85.8\,s). Notably, the $e=1$ RC-safe catalogs preserve $35.4\%$ ($86/243$ at $n=8$) and $34.6\%$ ($700/2023$ at $n=10$) of single-orientation capacity---somewhat below $50\%$ due to self-RC exclusion and tighter cross-orientation sphere packing---while eliminating reverse-complement collisions altogether.
+
+\begin{table}[t]
+\centering
+\caption{Six verified bidirectional RC-safe FREE barcode catalogs for orientation-agnostic sequencing. Union sphere sizes $\Sbar(b,e) = \Sfree(b,e) \cup \Sfree(\rc{b},e)$ are exact; $\Tm$ is evaluated under \citet{santalucia1998} (50\,mM Na$^+$, 250\,nM); $t$ (s) reports wall-clock time to reach best $M$ (with $(12,2)$ run on the 20-core CPU fallback; 109.3\,s total). Every catalog achieved 0 sphere collisions, 0 biophysical failures, max homopolymer length 2, and 100\% exact DP prefix-ID compatibility.}
+\label{tab:rc}
+\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{@{}crrrrrrrrr@{}}
+\toprule
+$(n,e)$ & $|\mathcal{U}_{\mathrm{RC}}|$ & $M$ & $\bar{s}_{\mathrm{RC}} \pm \mathrm{SD}$ & $[\min,\max]$ & $M_{\mathrm{vol}}$ & GC (\%) & $\Tm$ ($^\circ$C) & DP pass & $t$ (s) \\
+\midrule
+$(8,1)$  &  30{,}498 &  86 &  129.6 $\pm$   8.6 & [108, 144]   &   505 & 49.7 $\pm$ 11.3 & 12.52 $\pm$ 6.07 & 500/500 & 13.9 \\
+$(10,1)$ & 360{,}022 & 700 &  166.9 $\pm$   9.2 & [140, 184]   & 6{,}281 & 49.8 $\pm$  8.8 & 25.97 $\pm$ 4.63 & 250/250 & 64.1 \\
+$(8,2)$  &   8{,}056 &   3 & 2283.7 $\pm$ 233.6 & [2020, 2465] &    28 & 50.0 $\pm$  0.0 & 12.57 $\pm$ 1.83 & 500/500 &  3.8 \\
+$(9,2)$  &  53{,}626 &   6 & 3166.7 $\pm$ 280.1 & [2932, 3567] &    82 & 48.1 $\pm$  5.7 & 18.40 $\pm$ 4.53 & 500/500 &  9.8 \\
+$(10,2)$ & 270{,}242 &  11 & 4543.6 $\pm$ 425.2 & [3930, 5491] &   230 & 49.1 $\pm$  8.3 & 25.80 $\pm$ 5.48 & 500/500 & 26.6 \\
+$(12,2)$ & 3{,}976{,}720$^\dagger$ & 42 & 7138.0 $\pm$ 495.9 & [6327, 8523] & 2{,}350 & 49.4 $\pm$ 6.5 & 35.11 $\pm$ 3.50 & 500/500 & 85.8 \\
+\bottomrule
+\multicolumn{10}{@{}l}{\scriptsize $^\dagger$Pre-filter $|\mathcal{U}(12)|$; self-RC sphere collisions are rejected on the fly during CPU set-packing.}
+\end{tabular}
+\end{table}
+
+\subsection{External Compatibility and Biophysical/Thermodynamic Uniformity}
+
+Every single one of the 12 exported catalogs passed both exhaustive exact decoding-sphere verification (0 duplicates, 0 biophysical violations, 0 collisions across all $4^n$ prefixes) and end-to-end DP \texttt{free\_divergence} prefix-identification testing with random 12-bp flanking sequences (500/500 at $M\le 250$, 250/250 for $M=625$ and $M=700$, and 100/100 for $M=2023$; 0 misassignments, 0 ambiguities, 0 false rejections). Thus, the standard catalogs serve as verified drop-in replacements in the \texttt{freebarcodes} software pipeline without modifying the decoder.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig3_biophysics_tm.pdf}
+  \caption{Biophysical and thermodynamic uniformity of our standard catalogs versus \citet{hawkins2018} baselines, plus RC-safe capacities. \textbf{A.} Nearest-neighbor melting temperatures ($\Tm$, \citet{santalucia1998}, 50\,mM Na$^+$, 250\,nM; mean $\pm$ SD) closely track baseline distributions across all $(n,e)$. \textbf{B.} GC-content distributions (mean $\pm$ SD) remain centered near 50\% within the exact $g_{\max}(n)$ envelope. \textbf{C.} Log-scale capacities of the six bidirectional RC-safe catalogs.}
+  \label{fig3:bio}
+\end{figure}
+
+Figure~\ref{fig3:bio}A--B and Table~\ref{tab:biophys} confirm that prioritizing compact decoding spheres does not introduce thermodynamic or compositional skew. Across all six standard regimes, maximum homopolymer length is strictly 2, zero \texttt{GGC} motifs or 3-bp internal hairpins occur, GC content stays tightly centered near 50\% (48.4\%--52.8\% vs.\ 49.0\%--50.9\% baseline), and mean SantaLucia $\Tm$ agrees with the PNAS 2018 baselines within $0.10^\circ\mathrm{C}$ for all three $e=1$ catalogs and within $1.09^\circ\mathrm{C}$ for $e=2$ ($25.70 \pm 4.81^\circ\mathrm{C}$ vs.\ $25.73 \pm 4.71^\circ\mathrm{C}$ at $n=10, e=1$; $25.29 \pm 4.24^\circ\mathrm{C}$ vs.\ $25.97 \pm 4.58^\circ\mathrm{C}$ at $n=10, e=2$). Because shorter barcodes carry higher terminal-initiation penalties, absolute $\Tm$ scales monotonically with length from $\sim 12^\circ\mathrm{C}$ ($n=8$) to $\sim 35^\circ\mathrm{C}$ ($n=12$) at 50\,mM Na$^+$; in practice, barcodes are synthesized embedded within longer sequencing adapters.
+
+\begin{table}[t]
+\centering
+\caption{Biophysical, SantaLucia (1998) nearest-neighbor $\Tm$ (50\,mM Na$^+$, 250\,nM), and exact DP prefix-ID compatibility comparison between our standard catalogs and the \citet{hawkins2018} baselines.}
+\label{tab:biophys}
+\footnotesize
+\setlength{\tabcolsep}{4.8pt}
+\begin{tabular}{@{}crrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{GC \% (mean $\pm$ SD)} & \multicolumn{2}{c}{$\Tm$ $^\circ$C (mean $\pm$ SD)} & \multicolumn{2}{c}{$\Tm$ range ($^\circ$C)} & Ours DP \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+$(n,e)$ & PNAS 2018 & Ours & PNAS 2018 & Ours & PNAS 2018 & Ours & prefix ID \\
+\midrule
+$(8,1)$  & 49.0 $\pm$ 10.3 & 49.3 $\pm$ 10.7 & 11.99 $\pm$ 5.71 & 11.89 $\pm$ 5.87 & 22.34 & 25.36 & 500/500 \\
+$(9,1)$  & 49.9 $\pm$  5.6 & 49.8 $\pm$  5.6 & 19.81 $\pm$ 3.60 & 19.82 $\pm$ 3.82 & 17.28 & 18.09 & 250/250 \\
+$(10,1)$ & 49.4 $\pm$  8.5 & 49.4 $\pm$  8.8 & 25.73 $\pm$ 4.71 & 25.70 $\pm$ 4.81 & 22.70 & 22.70 & 100/100 \\
+$(8,2)$  & 50.0 $\pm$ 10.2 & 52.8 $\pm$  8.3 & 13.30 $\pm$ 3.97 & 13.50 $\pm$ 5.19 & 12.45 & 16.02 & 500/500 \\
+$(9,2)$  & 50.9 $\pm$  5.7 & 52.6 $\pm$  5.1 & 19.85 $\pm$ 2.61 & 20.94 $\pm$ 3.31 &  7.97 & 10.33 & 500/500 \\
+$(10,2)$ & 50.0 $\pm$  8.6 & 48.4 $\pm$  8.1 & 25.97 $\pm$ 4.58 & 25.29 $\pm$ 4.24 & 17.38 & 14.33 & 500/500 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Monte Carlo Decoding Performance}
+
+Figure~\ref{fig4:mc} and Table~\ref{tab:mc} report exact decoding outcomes across $100{,}000$ synthetic reads per catalog and error regime. Key observations include:
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.18em,topsep=0.2em]
+  \item \textbf{Exact bounded regime ($\le e$ edits).} Every standard and RC-safe catalog achieves $100.000\%$ correct recovery with $0$ misassignments and $0$ unassigned reads, empirically confirming the sphere-disjointness guarantees.
+  \item \textbf{Illumina-like regime.} All $e=2$ catalogs achieve $100.000\%$ recovery ($0$ errors). All $e=1$ catalogs recover $99.948\%$--$99.973\%$ of reads with misassignment rates of $0.003\%$--$0.009\%$, matching the PNAS 2018 baselines ($99.940\%$--$99.968\%$, $0.005\%$--$0.010\%$).
+  \item \textbf{Nanopore R10.4.1-like regime.} Single-error catalogs ($e=1$) recover $98.063\%$--$98.835\%$ of reads with $0.270\%$--$0.296\%$ misassignment (compared to $98.046\%$--$98.820\%$ and $0.229\%$--$0.313\%$ for PNAS 2018). Upgrading to $e=2$ boosts recovery to $99.917\%$--$99.951\%$ and suppresses misassignment by roughly two orders of magnitude to $0.000\%$--$0.005\%$ ($0/100{,}000$ wrong at $n=10, e=2$). Bidirectional RC-safe sets achieve virtually identical robustness ($98.813\%$ and $0.141\%$ wrong at $n=8, e=1$; $99.901\%$--$99.950\%$ and $\le 0.002\%$ wrong for $e=2$).
+\end{enumerate}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig4_montecarlo_decoding.pdf}
+  \caption{Monte Carlo decoding performance ($100{,}000$ simulated reads per catalog and regime). \textbf{A.} Correct recovery rates across bounded ($\le e$), Illumina-like, and Nanopore R10.4.1-like error channels (orange squares mark PNAS 2018 baselines on Nanopore). \textbf{B.} Misassignment rates under the Nanopore R10.4.1-like profile comparing PNAS 2018 baselines, our standard catalogs, and our bidirectional RC-safe catalogs (teal diamonds, shown where simulated: $(8,1)$, $(8,2)$, $(9,2)$, $(10,2)$). Moving from $e=1$ to $e=2$ trades multiplexing capacity $M$ to raise Nanopore recovery ($98.06\%$--$98.84\% \to 99.92\%$--$99.95\%$) while cutting standard misassignment by $54\times$ at $n=8$ ($0.270\% \to 0.005\%$), $290\times$ at $n=9$ ($0.290\% \to 0.001\%$), and to $0/100{,}000$ ($0.296\% \to 0.000\%$) at $n=10$.}
+  \label{fig4:mc}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Monte Carlo decoding benchmark ($100{,}000$ reads per regime). Bounded ($\le e$) results were identically $100.000\%$ recovery / $0$ wrong for every catalog and are omitted for conciseness. Values show recovery (\%) and misassignment (\%); remainder is unassigned.}
+\label{tab:mc}
+\footnotesize
+\setlength{\tabcolsep}{4.0pt}
+\begin{tabular}{@{}lcrrrrrrrr@{}}
+\toprule
+& & \multicolumn{4}{c}{Illumina-like} & \multicolumn{4}{c}{Nanopore R10.4.1-like} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+& & \multicolumn{2}{c}{PNAS 2018} & \multicolumn{2}{c}{Ours} & \multicolumn{2}{c}{PNAS 2018} & \multicolumn{2}{c}{Ours} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Catalog & $M$ & Rec.\ & Mis.\ & Rec.\ & Mis.\ & Rec.\ & Mis.\ & Rec.\ & Mis.\ \\
+\midrule
+$(8,1)$      & 243   & 99.968 & 0.005 & 99.973 & 0.007 & 98.820 & 0.229 & 98.835 & 0.270 \\
+$(9,1)$      & 625   & 99.966 & 0.010 & 99.948 & 0.007 & 98.375 & 0.283 & 98.441 & 0.290 \\
+$(10,1)$     & 2{,}023 & 99.940 & 0.006 & 99.948 & 0.009 & 98.046 & 0.313 & 98.063 & 0.296 \\
+$(8,2)$      & 9     & 100.000 & 0.000 & 100.000 & 0.000 & 99.961 & 0.002 & 99.951 & 0.005 \\
+$(9,2)$      & 15    & 100.000 & 0.000 & 100.000 & 0.000 & 99.934 & 0.001 & 99.924 & 0.001 \\
+$(10,2)$     & 32    & 100.000 & 0.000 & 100.000 & 0.000 & 99.879 & 0.003 & 99.917 & 0.000 \\
+\midrule
+$(8,1)$ RC   & 86    & --- & --- & 99.961 & 0.003 & --- & --- & 98.813 & 0.141 \\
+$(8,2)$ RC   & 3     & --- & --- & 100.000 & 0.000 & --- & --- & 99.950 & 0.001 \\
+$(9,2)$ RC   & 6     & --- & --- & 100.000 & 0.000 & --- & --- & 99.926 & 0.002 \\
+$(10,2)$ RC  & 11    & --- & --- & 100.000 & 0.000 & --- & --- & 99.901 & 0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Notably, increasing catalog density by up to $+28.6\%$ does not degrade decoding safety: on Nanopore R10.4.1, misassignment rates for our denser catalogs remain indistinguishable from the smaller PNAS 2018 baselines (e.g., $0.296\%$ vs.\ $0.313\%$ at $(10,1)$ and $0.000\%$ vs.\ $0.003\%$ at $(10,2)$), because exact sphere disjointness forbids any extra cross-talk within radius $e$ and only rare $\ge e+1$-edit events enter another barcode's sphere.
+
+% =============================================================================
+\section{Discussion and Limitations}
+\label{sec:limitations}
+% =============================================================================
+
+Our results demonstrate that treating indel-correcting DNA barcode design as a volume-aware set-packing problem yields consistent, practically useful capacity gains over lexicographic greedy closure without modifying downstream decoding software or sacrificing biophysical quality. Because modern sequencing experiments often pair short barcodes in combinatorial dual-indexing schemes \citep{kircher2012}, even modest single-end increases compound quadratically: raising $(n=10, e=1)$ from $1{,}903$ to $2{,}023$ expands dual-index combinations from $3.62\times 10^6$ to $4.09\times 10^6$ ($+13.0\%$), and raising $(n=8, e=2)$ from $7$ to $9$ expands dual-index capacity from $49$ to $81$ ($+65.3\%$).
+
+Several limitations should be noted honestly:
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em,topsep=0.25em]
+  \item \textbf{Scaling limit of CSR-backed GPU search ($n \in \{11,12\}, e=2$).} Precomputing explicit sorted CSR decoding spheres becomes memory-prohibitive above $n=10$ for $e=2$. Our 20-core CPU on-the-fly fallback relied on randomized full-universe greedy restarts without smallest-sphere prioritization or GPU-scale 1-for-2 upgrades, and consequently fell short of the published \citet{hawkins2018} standard baselines ($M=58$ vs.\ $75$ at $n=11, e=2$; $M=122$ vs.\ $179$ at $n=12, e=2$; both in $\sim 96$--$102$\,s). Implementing on-the-fly GPU sphere generation directly in registers/shared memory---avoiding multi-GB CSR tables while retaining smallest-sphere weighting and exact 1-for-2 exchanges---is a natural next step to surpass $n=11$ and $n=12$ as well.
+  \item \textbf{Synthetic versus empirical sequencing error traces.} Our Monte Carlo benchmarks model substitutions, insertions, and deletions as independent i.i.d.\ events with random 3-bp flanks. Real Illumina and Oxford Nanopore basecaller outputs exhibit context-dependent homopolymer length errors, quality-score skew, and adapter ligation artifacts. While exact exclusion of homopolymer triplets and \texttt{GGC} motifs mitigates dominant systematic biases, empirical validation on real multiplexed libraries and raw signal traces (e.g., alongside neural demultiplexers such as \citet{wick2018}) remains essential before critical clinical deployment.
+  \item \textbf{Certified lower bounds, not global optima.} The reported capacities are verified lower bounds on the largest valid packings inside $\Un$; they remain well below the naive volume upper bounds $M_{\mathrm{vol}} = \lfloor 4^n / \bar{s} \rfloor$ (6.6\%--23.9\% ambient coverage), reflecting the intrinsic geometric overhead of packing irregular discrete edit spheres under biophysical constraints.
+  \item \textbf{Finite-set volume exception at $(n=8, e=2)$.} While five of six standard regimes strictly lowered mean sphere volume relative to PNAS 2018, the sparse $(n=8, e=2)$ set shifted slightly upward ($+1.79\%$) while packing two additional barcodes ($7 \to 9$). Objective functions that combine sphere volume with conflict-graph residual degree could further tighten small-$M$ packings.
+\end{enumerate}
+
+% =============================================================================
+\section{Conclusion and Data Availability}
+% =============================================================================
+
+We presented a volume-aware multi-island GPU set-packing framework for FREE indel-correcting DNA sequencing barcodes. By explicitly exploiting decoding-sphere volume heterogeneity and executing exact 1-for-2 upgrades, plateau tabu moves, and ruin-and-recreate perturbations over occupancy/XOR-owner state arrays, we improved every published \citet{hawkins2018} baseline for $n \in \{8,9,10\}$ and $e \in \{1,2\}$ by $+3.2\%$ to $+28.6\%$, while preserving drop-in \texttt{free\_divergence} compatibility, GC balance, and SantaLucia (1998) $\Tm$ uniformity. We additionally constructed and verified six bidirectional reverse-complement-safe catalogs tailored to orientation-agnostic Nanopore workflows.
+
+All 12 verified barcode catalogs are formatted as standard FASTA and TSV files containing sequence identifiers, lengths, GC counts/percentages, exact decoding-sphere volumes, RC-safe flags, and verification status, accompanied by independent Python scripts for exact DP prefix-identification testing, SantaLucia (1998) $\Tm$ profiling, Monte Carlo read simulation, and figure reproduction. All artifacts and source code are hosted at \url{https://github.com/anramir/free-barcodes-gpu} (code under Apache-2.0; catalogs, figures, and manuscript under CC-BY-4.0).
+
+\section*{Funding}
+This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+
+\section*{Competing Interests}
+The author declares no competing interests.
+
+\section*{AI Assistance Disclosure}
+AI coding and review assistants were used to help draft and refactor CUDA/Python scripts, run automated verification checks, and refine manuscript prose and formatting. All algorithms, data, citations, and final scientific claims were validated computationally and remain the sole responsibility of the author.
+
+% =============================================================================
+% References (all 15 citations verified via primary literature records)
+% =============================================================================
+\footnotesize
+\begin{thebibliography}{15}
+\setlength{\itemsep}{0.10em}
+
+\bibitem[Buschmann and Bystrykh(2013)]{buschmann2013}
+Buschmann, T. and Bystrykh, L.~V. (2013).
+\newblock Levenshtein error-correcting barcodes for multiplexed {DNA} sequencing.
+\newblock \textit{BMC Bioinformatics}, 14, 272.
+
+\bibitem[Bystrykh(2012)]{bystrykh2012}
+Bystrykh, L.~V. (2012).
+\newblock Generalized {DNA} barcode design based on {Hamming} codes.
+\newblock \textit{PLoS ONE}, 7(5), e36852.
+
+\bibitem[Conway and Sloane(1986)]{conway1986}
+Conway, J.~H. and Sloane, N.~J.~A. (1986).
+\newblock Lexicographic codes: error-correcting codes from game theory.
+\newblock \textit{IEEE Transactions on Information Theory}, 32(3), 337--348.
+
+\bibitem[Faircloth and Glenn(2012)]{faircloth2012}
+Faircloth, B.~C. and Glenn, T.~C. (2012).
+\newblock Not all sequence tags are created equal: designing and validating sequence identification tags robust to indels.
+\newblock \textit{PLoS ONE}, 7(8), e42543.
+
+\bibitem[Glover(1989)]{glover1989}
+Glover, F. (1989).
+\newblock Tabu search---Part {I}.
+\newblock \textit{ORSA Journal on Computing}, 1(3), 190--206.
+
+\bibitem[Hamady \textit{et~al.}(2008)]{hamady2008}
+Hamady, M., Walker, J.~J., Harris, J.~K., Gold, N.~J., and Knight, R. (2008).
+\newblock Error-correcting barcoded primers for pyrosequencing hundreds of samples in multiplex.
+\newblock \textit{Nature Methods}, 5(3), 235--237.
+
+\bibitem[Hawkins \textit{et~al.}(2018)]{hawkins2018}
+Hawkins, J.~A., Jones, S.~K., Jr., Finkelstein, I.~J., and Press, W.~H. (2018).
+\newblock Indel-correcting {DNA} barcodes for high-throughput sequencing.
+\newblock \textit{Proceedings of the National Academy of Sciences}, 115(27), E6217--E6226.
+
+\bibitem[Kircher \textit{et~al.}(2012)]{kircher2012}
+Kircher, M., Sawyer, S., and Meyer, M. (2012).
+\newblock Double indexing overcomes inaccuracies in multiplex sequencing on the {Illumina} platform.
+\newblock \textit{Nucleic Acids Research}, 40(1), e3.
+
+\bibitem[Krishnan \textit{et~al.}(2011)]{krishnan2011}
+Krishnan, A.~R., Sweeney, M., Vasic, J., Galbraith, D.~W., and Vasic, B. (2011).
+\newblock Barcodes for {DNA} sequencing with guaranteed error correction capability.
+\newblock \textit{Electronics Letters}, 47(4), 236--237.
+
+\bibitem[Levenshtein(1966)]{levenshtein1966}
+Levenshtein, V.~I. (1966).
+\newblock Binary codes capable of correcting deletions, insertions, and reversals.
+\newblock \textit{Soviet Physics Doklady}, 10(8), 707--710.
+
+\bibitem[Nakamura \textit{et~al.}(2011)]{nakamura2011}
+Nakamura, K., Oshima, T., Morimoto, T., Ikeda, S., Yoshikawa, H., Shiwa, Y., Ishikawa, S., Linak, M.~C., Hirai, A., Takahashi, H., Altaf-Ul-Amin, M., Ogasawara, N., and Kanaya, S. (2011).
+\newblock Sequence-specific error profile of {Illumina} sequencers.
+\newblock \textit{Nucleic Acids Research}, 39(13), e90.
+
+\bibitem[SantaLucia(1998)]{santalucia1998}
+SantaLucia, J., Jr. (1998).
+\newblock A unified view of polymer, dumbbell, and oligonucleotide {DNA} nearest-neighbor thermodynamics.
+\newblock \textit{Proceedings of the National Academy of Sciences}, 95(4), 1460--1465.
+
+\bibitem[Schrimpf \textit{et~al.}(2000)]{schrimpf2000}
+Schrimpf, G., Schneider, J., Stamm-Wilbrandt, H., and Dueck, G. (2000).
+\newblock Record breaking optimization results using the ruin and recreate principle.
+\newblock \textit{Journal of Computational Physics}, 159(2), 139--171.
+
+\bibitem[Sereika \textit{et~al.}(2022)]{sereika2022}
+Sereika, M., Kirkegaard, R.~H., Karst, S.~M., Michaelsen, T.~Y., S{\o}rensen, E.~A., Wollenberg, R.~D., and Albertsen, M. (2022).
+\newblock {Oxford Nanopore R10.4} long-read sequencing enables the generation of near-finished bacterial genomes from pure cultures and metagenomes without short-read or reference polishing.
+\newblock \textit{Nature Methods}, 19(7), 823--826.
+
+\bibitem[Wick \textit{et~al.}(2018)]{wick2018}
+Wick, R.~R., Judd, L.~M., and Holt, K.~E. (2018).
+\newblock Deepbinner: Demultiplexing barcoded {Oxford Nanopore} reads with deep convolutional neural networks.
+\newblock \textit{PLOS Computational Biology}, 14(11), e1006583.
+
+\end{thebibliography}
+
+\end{document}

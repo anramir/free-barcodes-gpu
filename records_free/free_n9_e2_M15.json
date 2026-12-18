@@ -1,0 +1,27 @@
+{
+  "n": 9,
+  "e": 2,
+  "rc_safe": false,
+  "gc_max": 5,
+  "size": 15,
+  "solver": "solver_free_gpu",
+  "seed": 42,
+  "elapsed_sec": 8.32182,
+  "words": [
+    "AACCGTCGA",
+    "ATGGAGAGG",
+    "ACAAGCTGG",
+    "AGGTTCTTC",
+    "TAAGAACGG",
+    "TTGGACCTC",
+    "TCTCCTTGA",
+    "TGTTGGTGG",
+    "CTTCGCAGT",
+    "CCAACACCA",
+    "CGGTGTAAG",
+    "GAGCCACAA",
+    "GTCACGGAT",
+    "GCCTAGTTC",
+    "GGAATTGAC"
+  ]
+}

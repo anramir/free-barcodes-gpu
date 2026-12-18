@@ -1,0 +1,1400 @@
+>BC_10_1_RC_0001 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+AACAACGAAC
+>BC_10_1_RC_0002 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+AACAAGGAGG
+>BC_10_1_RC_0003 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AACAATAGCC
+>BC_10_1_RC_0004 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+AACACTCTCC
+>BC_10_1_RC_0005 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+AACAGAAGTC
+>BC_10_1_RC_0006 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+AACAGCCAGG
+>BC_10_1_RC_0007 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AACATTCTGG
+>BC_10_1_RC_0008 len=10 e=1 gc=4/10 rc_safe=1 sph=74
+AACCAAGCAA
+>BC_10_1_RC_0009 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+AACCGACACC
+>BC_10_1_RC_0010 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+AACCTCACGG
+>BC_10_1_RC_0011 len=10 e=1 gc=4/10 rc_safe=1 sph=74
+AACCTTGCTT
+>BC_10_1_RC_0012 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AACGATAAGG
+>BC_10_1_RC_0013 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+AACGCCGCAT
+>BC_10_1_RC_0014 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+AACGCCTTCC
+>BC_10_1_RC_0015 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AACGGTCATT
+>BC_10_1_RC_0016 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+AACGTGATGG
+>BC_10_1_RC_0017 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+AACTAACGTG
+>BC_10_1_RC_0018 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+AACTCCAGCC
+>BC_10_1_RC_0019 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+AACTGAAGAG
+>BC_10_1_RC_0020 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+AACTGCTCGG
+>BC_10_1_RC_0021 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+AACTTCCGAT
+>BC_10_1_RC_0022 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+AACTTGGTCC
+>BC_10_1_RC_0023 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+AAGAATGTCG
+>BC_10_1_RC_0024 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AAGACGGATT
+>BC_10_1_RC_0025 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+AAGAGCGCCA
+>BC_10_1_RC_0026 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+AAGAGGAAGG
+>BC_10_1_RC_0027 len=10 e=1 gc=5/10 rc_safe=1 sph=81
+AAGAGGTGTG
+>BC_10_1_RC_0028 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+AAGATACGCA
+>BC_10_1_RC_0029 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+AAGCACCACC
+>BC_10_1_RC_0030 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+AAGCGACGTA
+>BC_10_1_RC_0031 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+AAGCGTTGCG
+>BC_10_1_RC_0032 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+AAGCTCCGTT
+>BC_10_1_RC_0033 len=10 e=1 gc=4/10 rc_safe=1 sph=70
+AAGGAATTGG
+>BC_10_1_RC_0034 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AAGGAGTCAA
+>BC_10_1_RC_0035 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+AAGGTCGCTC
+>BC_10_1_RC_0036 len=10 e=1 gc=4/10 rc_safe=1 sph=70
+AAGGTTCCAA
+>BC_10_1_RC_0037 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+AAGTAGACAG
+>BC_10_1_RC_0038 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+AAGTGGTGCC
+>BC_10_1_RC_0039 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+AAGTGTGATC
+>BC_10_1_RC_0040 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+AATAAGCCGG
+>BC_10_1_RC_0041 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+AATACACTGG
+>BC_10_1_RC_0042 len=10 e=1 gc=4/10 rc_safe=1 sph=74
+AATACCAACC
+>BC_10_1_RC_0043 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+AATAGTCGTG
+>BC_10_1_RC_0044 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+AATATGCACC
+>BC_10_1_RC_0045 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+AATCACATCC
+>BC_10_1_RC_0046 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+AATCGCTGTT
+>BC_10_1_RC_0047 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AATCTTCTCC
+>BC_10_1_RC_0048 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+AATGCACAAG
+>BC_10_1_RC_0049 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+AATGCGCCGA
+>BC_10_1_RC_0050 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AATGTTGAGG
+>BC_10_1_RC_0051 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AATTACTGCC
+>BC_10_1_RC_0052 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+AATTCAGTCC
+>BC_10_1_RC_0053 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+AATTCGACGG
+>BC_10_1_RC_0054 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+AATTGCCTAC
+>BC_10_1_RC_0055 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+AATTGTCAGC
+>BC_10_1_RC_0056 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+ACAACTCTAG
+>BC_10_1_RC_0057 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ACAAGATGGA
+>BC_10_1_RC_0058 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+ACACAATCGT
+>BC_10_1_RC_0059 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+ACACCACTAA
+>BC_10_1_RC_0060 len=10 e=1 gc=5/10 rc_safe=1 sph=83
+ACACCGTTCT
+>BC_10_1_RC_0061 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+ACAGACCATC
+>BC_10_1_RC_0062 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+ACAGCTCGCA
+>BC_10_1_RC_0063 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+ACAGGACGGT
+>BC_10_1_RC_0064 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+ACAGGATATG
+>BC_10_1_RC_0065 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+ACAGTCAACC
+>BC_10_1_RC_0066 len=10 e=1 gc=5/10 rc_safe=1 sph=91
+ACATCGTGAG
+>BC_10_1_RC_0067 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+ACATTCCGCC
+>BC_10_1_RC_0068 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+ACCAACTTCG
+>BC_10_1_RC_0069 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+ACCAAGACCT
+>BC_10_1_RC_0070 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+ACCACCTGCT
+>BC_10_1_RC_0071 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+ACCAGTGTCG
+>BC_10_1_RC_0072 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+ACCATCGCCT
+>BC_10_1_RC_0073 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ACCATTCATC
+>BC_10_1_RC_0074 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ACCGAGTAAT
+>BC_10_1_RC_0075 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+ACCGCTGACT
+>BC_10_1_RC_0076 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+ACCTACGCTA
+>BC_10_1_RC_0077 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+ACCTGAACTG
+>BC_10_1_RC_0078 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+ACGACTGCCA
+>BC_10_1_RC_0079 len=10 e=1 gc=4/10 rc_safe=1 sph=90
+ACGCACATAT
+>BC_10_1_RC_0080 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+ACGCCAGAAC
+>BC_10_1_RC_0081 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+ACGCTAGGTC
+>BC_10_1_RC_0082 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+ACGGTCTCCT
+>BC_10_1_RC_0083 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+ACGGTGTACG
+>BC_10_1_RC_0084 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+ACGTAGCCTG
+>BC_10_1_RC_0085 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+ACGTAGTAGT
+>BC_10_1_RC_0086 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+ACGTCCATTC
+>BC_10_1_RC_0087 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+ACGTGGAAGC
+>BC_10_1_RC_0088 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+ACTACTTGAG
+>BC_10_1_RC_0089 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+ACTATGTCCA
+>BC_10_1_RC_0090 len=10 e=1 gc=4/10 rc_safe=1 sph=91
+ACTCGATAGA
+>BC_10_1_RC_0091 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+ACTCTGTATC
+>BC_10_1_RC_0092 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+ACTGACCGGA
+>BC_10_1_RC_0093 len=10 e=1 gc=5/10 rc_safe=1 sph=92
+ACTGCACTCA
+>BC_10_1_RC_0094 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+ACTGCCAACG
+>BC_10_1_RC_0095 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+ACTGTGGTTG
+>BC_10_1_RC_0096 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+ACTGTTCGCC
+>BC_10_1_RC_0097 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+ACTTCAGAGG
+>BC_10_1_RC_0098 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+AGAACATCCA
+>BC_10_1_RC_0099 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+AGAAGCAAGC
+>BC_10_1_RC_0100 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+AGAAGCTGAT
+>BC_10_1_RC_0101 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+AGACACATGA
+>BC_10_1_RC_0102 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+AGACAGTGCC
+>BC_10_1_RC_0103 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+AGACTTACGG
+>BC_10_1_RC_0104 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+AGAGCCGGTT
+>BC_10_1_RC_0105 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+AGATCGGTCC
+>BC_10_1_RC_0106 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+AGATGCGTGG
+>BC_10_1_RC_0107 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+AGCATCTTCA
+>BC_10_1_RC_0108 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+AGCCACAAGC
+>BC_10_1_RC_0109 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+AGCCATGTAG
+>BC_10_1_RC_0110 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+AGCCGAAGTG
+>BC_10_1_RC_0111 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+AGCCTAATCG
+>BC_10_1_RC_0112 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+AGCCTCTACT
+>BC_10_1_RC_0113 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+AGCCTGCCTT
+>BC_10_1_RC_0114 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+AGCGAACTAC
+>BC_10_1_RC_0115 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+AGCGCACTTG
+>BC_10_1_RC_0116 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+AGCGGTTCGT
+>BC_10_1_RC_0117 len=10 e=1 gc=5/10 rc_safe=1 sph=86
+AGCGTGTGTT
+>BC_10_1_RC_0118 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+AGCTCGTCGT
+>BC_10_1_RC_0119 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+AGCTTAGTCT
+>BC_10_1_RC_0120 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+AGGAGTGTCA
+>BC_10_1_RC_0121 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+AGGATTCTAG
+>BC_10_1_RC_0122 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+AGGTAAGTTC
+>BC_10_1_RC_0123 len=10 e=1 gc=5/10 rc_safe=1 sph=86
+AGGTCTACAC
+>BC_10_1_RC_0124 len=10 e=1 gc=5/10 rc_safe=1 sph=83
+AGGTGAACTC
+>BC_10_1_RC_0125 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+AGGTGAGGAG
+>BC_10_1_RC_0126 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+AGGTTATGTG
+>BC_10_1_RC_0127 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+AGGTTGTCGC
+>BC_10_1_RC_0128 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+AGTAACCTTC
+>BC_10_1_RC_0129 len=10 e=1 gc=4/10 rc_safe=1 sph=91
+AGTAGCATCT
+>BC_10_1_RC_0130 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+AGTATGGAAG
+>BC_10_1_RC_0131 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+AGTCCTGATT
+>BC_10_1_RC_0132 len=10 e=1 gc=5/10 rc_safe=1 sph=92
+AGTGCTGTAG
+>BC_10_1_RC_0133 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+AGTTATACGC
+>BC_10_1_RC_0134 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+AGTTCACAGA
+>BC_10_1_RC_0135 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+AGTTGCGTTC
+>BC_10_1_RC_0136 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATAACTCCTG
+>BC_10_1_RC_0137 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATAAGCCTCA
+>BC_10_1_RC_0138 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+ATAAGCGTGT
+>BC_10_1_RC_0139 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+ATACACGCCG
+>BC_10_1_RC_0140 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+ATACGAGGTT
+>BC_10_1_RC_0141 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATAGCCTTGA
+>BC_10_1_RC_0142 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+ATAGCGAAGA
+>BC_10_1_RC_0143 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+ATAGGAGTGG
+>BC_10_1_RC_0144 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATAGGTAACG
+>BC_10_1_RC_0145 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATAGGTCTTC
+>BC_10_1_RC_0146 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+ATAGTGCCAT
+>BC_10_1_RC_0147 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+ATATCTTGCC
+>BC_10_1_RC_0148 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+ATCATCAGTC
+>BC_10_1_RC_0149 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+ATCCGAGAGC
+>BC_10_1_RC_0150 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+ATCCTACTGT
+>BC_10_1_RC_0151 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+ATCGGACCTC
+>BC_10_1_RC_0152 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATCTAACCGA
+>BC_10_1_RC_0153 len=10 e=1 gc=5/10 rc_safe=1 sph=87
+ATCTCGGACA
+>BC_10_1_RC_0154 len=10 e=1 gc=6/10 rc_safe=1 sph=90
+ATCTCTCGCG
+>BC_10_1_RC_0155 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+ATCTGTCAAG
+>BC_10_1_RC_0156 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+ATGAACACGA
+>BC_10_1_RC_0157 len=10 e=1 gc=6/10 rc_safe=1 sph=87
+ATGCCAGCTC
+>BC_10_1_RC_0158 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+ATGCGCCTCT
+>BC_10_1_RC_0159 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+ATGCTGAATC
+>BC_10_1_RC_0160 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATGGTGTTAG
+>BC_10_1_RC_0161 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+ATGTAAGAGC
+>BC_10_1_RC_0162 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+ATGTTACCTC
+>BC_10_1_RC_0163 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATTCAAGCTG
+>BC_10_1_RC_0164 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATTCGTGGAT
+>BC_10_1_RC_0165 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+ATTCTGCTCT
+>BC_10_1_RC_0166 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+ATTGACCACT
+>BC_10_1_RC_0167 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+ATTGAGGAAC
+>BC_10_1_RC_0168 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+ATTGCCGATT
+>BC_10_1_RC_0169 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+ATTGCTAGAG
+>BC_10_1_RC_0170 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+CAACCGCCAT
+>BC_10_1_RC_0171 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CAACCGTAGG
+>BC_10_1_RC_0172 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+CAACTACCGC
+>BC_10_1_RC_0173 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+CAAGCCTGGT
+>BC_10_1_RC_0174 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CAAGCTCGAC
+>BC_10_1_RC_0175 len=10 e=1 gc=4/10 rc_safe=1 sph=76
+CAAGGTTAAG
+>BC_10_1_RC_0176 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CAAGTTCTCA
+>BC_10_1_RC_0177 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+CAATCTCCAA
+>BC_10_1_RC_0178 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+CAATGATCTG
+>BC_10_1_RC_0179 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+CAATGCAGAT
+>BC_10_1_RC_0180 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CAATGTGGTA
+>BC_10_1_RC_0181 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+CACACAAGAT
+>BC_10_1_RC_0182 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+CACACGTCGA
+>BC_10_1_RC_0183 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+CACAGATTGG
+>BC_10_1_RC_0184 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CACATGCCGT
+>BC_10_1_RC_0185 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CACCAGAAGG
+>BC_10_1_RC_0186 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CACCTGATGC
+>BC_10_1_RC_0187 len=10 e=1 gc=6/10 rc_safe=1 sph=87
+CACGCCTACA
+>BC_10_1_RC_0188 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CACGCGGTTA
+>BC_10_1_RC_0189 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CACGTCTTGC
+>BC_10_1_RC_0190 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CACTGGACCT
+>BC_10_1_RC_0191 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+CAGCAATGGA
+>BC_10_1_RC_0192 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CAGTAGCCGA
+>BC_10_1_RC_0193 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+CATACGAGCC
+>BC_10_1_RC_0194 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+CATATACCAC
+>BC_10_1_RC_0195 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+CATCACTCAT
+>BC_10_1_RC_0196 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CATCAGACCG
+>BC_10_1_RC_0197 len=10 e=1 gc=6/10 rc_safe=1 sph=91
+CATCGTGCTC
+>BC_10_1_RC_0198 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+CATCTAGTGA
+>BC_10_1_RC_0199 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+CATGAGAGTA
+>BC_10_1_RC_0200 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CATGCCTCTG
+>BC_10_1_RC_0201 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+CATGTAAGCT
+>BC_10_1_RC_0202 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+CATGTTGCCA
+>BC_10_1_RC_0203 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+CATTATTGCG
+>BC_10_1_RC_0204 len=10 e=1 gc=4/10 rc_safe=1 sph=74
+CCAACAACTT
+>BC_10_1_RC_0205 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+CCAACGGTAA
+>BC_10_1_RC_0206 len=10 e=1 gc=4/10 rc_safe=1 sph=74
+CCAAGAAGAA
+>BC_10_1_RC_0207 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CCAAGATGCC
+>BC_10_1_RC_0208 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+CCAAGCCATT
+>BC_10_1_RC_0209 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+CCAAGGTGTT
+>BC_10_1_RC_0210 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+CCAAGTACAC
+>BC_10_1_RC_0211 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+CCAATGAACC
+>BC_10_1_RC_0212 len=10 e=1 gc=4/10 rc_safe=1 sph=70
+CCAATTAAGG
+>BC_10_1_RC_0213 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+CCACCGGATT
+>BC_10_1_RC_0214 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+CCAGGTTCTT
+>BC_10_1_RC_0215 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CCAGTCGGTT
+>BC_10_1_RC_0216 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CCAGTTGAGC
+>BC_10_1_RC_0217 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+CCATAAGAGG
+>BC_10_1_RC_0218 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+CCATGCTCAA
+>BC_10_1_RC_0219 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+CCATTCCAGG
+>BC_10_1_RC_0220 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+CCATTCGTAA
+>BC_10_1_RC_0221 len=10 e=1 gc=5/10 rc_safe=1 sph=76
+CCGAACCTTA
+>BC_10_1_RC_0222 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+CCGAAGGATT
+>BC_10_1_RC_0223 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+CCGAATCCAA
+>BC_10_1_RC_0224 len=10 e=1 gc=6/10 rc_safe=1 sph=79
+CCGAATTGCG
+>BC_10_1_RC_0225 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+CCGACTTGTA
+>BC_10_1_RC_0226 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CCGATTCTCC
+>BC_10_1_RC_0227 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+CCGCAACTGT
+>BC_10_1_RC_0228 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CCGCATAGAC
+>BC_10_1_RC_0229 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CCGCATGGTT
+>BC_10_1_RC_0230 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+CCGCTCTCTT
+>BC_10_1_RC_0231 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+CCGGTAACAG
+>BC_10_1_RC_0232 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CCGGTCTCAA
+>BC_10_1_RC_0233 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+CCGGTGATAA
+>BC_10_1_RC_0234 len=10 e=1 gc=6/10 rc_safe=1 sph=70
+CCGGTTGGAA
+>BC_10_1_RC_0235 len=10 e=1 gc=6/10 rc_safe=1 sph=79
+CCGGTTGTCT
+>BC_10_1_RC_0236 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+CCGTAGGACA
+>BC_10_1_RC_0237 len=10 e=1 gc=4/10 rc_safe=1 sph=74
+CCGTTAAGAA
+>BC_10_1_RC_0238 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+CCGTTCCGTT
+>BC_10_1_RC_0239 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+CCTAACCAGT
+>BC_10_1_RC_0240 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+CCTACCTTCC
+>BC_10_1_RC_0241 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CCTAGTATTG
+>BC_10_1_RC_0242 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+CCTAGTTCAA
+>BC_10_1_RC_0243 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CCTCATTGCC
+>BC_10_1_RC_0244 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+CCTCCAAGAA
+>BC_10_1_RC_0245 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CCTCCAGCTT
+>BC_10_1_RC_0246 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CCTCGTACAG
+>BC_10_1_RC_0247 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+CCTCTTCTAA
+>BC_10_1_RC_0248 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CCTGACGTAG
+>BC_10_1_RC_0249 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+CCTGTACTCC
+>BC_10_1_RC_0250 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+CCTGTTGATT
+>BC_10_1_RC_0251 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+CCTTAGCCAA
+>BC_10_1_RC_0252 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CCTTATGACT
+>BC_10_1_RC_0253 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CCTTCGAGAC
+>BC_10_1_RC_0254 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+CCTTGCATCC
+>BC_10_1_RC_0255 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+CGAATCACTT
+>BC_10_1_RC_0256 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+CGAATGAGCA
+>BC_10_1_RC_0257 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+CGACCGAACA
+>BC_10_1_RC_0258 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CGACCTTCAG
+>BC_10_1_RC_0259 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+CGACGTTACC
+>BC_10_1_RC_0260 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+CGACTGGAGA
+>BC_10_1_RC_0261 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CGAGAAGCCA
+>BC_10_1_RC_0262 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CGAGAATTAC
+>BC_10_1_RC_0263 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CGAGCCACAT
+>BC_10_1_RC_0264 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CGAGGACTTC
+>BC_10_1_RC_0265 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CGATACGGAC
+>BC_10_1_RC_0266 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+CGATAGATAC
+>BC_10_1_RC_0267 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+CGCAACAGAA
+>BC_10_1_RC_0268 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+CGCAGTCCTT
+>BC_10_1_RC_0269 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CGCCAATGCA
+>BC_10_1_RC_0270 len=10 e=1 gc=6/10 rc_safe=1 sph=87
+CGCCACGATA
+>BC_10_1_RC_0271 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+CGCCAGTTGT
+>BC_10_1_RC_0272 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+CGCCGTTAAT
+>BC_10_1_RC_0273 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CGCCTATGGT
+>BC_10_1_RC_0274 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+CGCGATTATA
+>BC_10_1_RC_0275 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CGCTATGCCT
+>BC_10_1_RC_0276 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CGCTCAAGGA
+>BC_10_1_RC_0277 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CGCTGCTAAC
+>BC_10_1_RC_0278 len=10 e=1 gc=5/10 rc_safe=1 sph=92
+CGCTGTAGTA
+>BC_10_1_RC_0279 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+CGCTTCGATT
+>BC_10_1_RC_0280 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CGGACAGCTA
+>BC_10_1_RC_0281 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CGGACGACAT
+>BC_10_1_RC_0282 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CGGATAGTGC
+>BC_10_1_RC_0283 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+CGGATTGTTA
+>BC_10_1_RC_0284 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CGGTCAATCG
+>BC_10_1_RC_0285 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+CGGTGAAGTG
+>BC_10_1_RC_0286 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+CGGTTACTCA
+>BC_10_1_RC_0287 len=10 e=1 gc=5/10 rc_safe=1 sph=92
+CGTATCGTAG
+>BC_10_1_RC_0288 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+CGTATGGATC
+>BC_10_1_RC_0289 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+CGTATTCCGC
+>BC_10_1_RC_0290 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+CTAACGGAGA
+>BC_10_1_RC_0291 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+CTACCATTGT
+>BC_10_1_RC_0292 len=10 e=1 gc=4/10 rc_safe=1 sph=85
+CTACTTCTCT
+>BC_10_1_RC_0293 len=10 e=1 gc=5/10 rc_safe=1 sph=87
+CTAGCCGTAT
+>BC_10_1_RC_0294 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CTAGCGGACT
+>BC_10_1_RC_0295 len=10 e=1 gc=5/10 rc_safe=1 sph=92
+CTAGCTCATC
+>BC_10_1_RC_0296 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+CTATCCAAGG
+>BC_10_1_RC_0297 len=10 e=1 gc=6/10 rc_safe=1 sph=91
+CTATGCTCGC
+>BC_10_1_RC_0298 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CTATGGTTAC
+>BC_10_1_RC_0299 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+CTATTCTGAC
+>BC_10_1_RC_0300 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+CTATTGGTGG
+>BC_10_1_RC_0301 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+CTCAGATAAC
+>BC_10_1_RC_0302 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+CTCAGTCTCC
+>BC_10_1_RC_0303 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+CTCATCTTAG
+>BC_10_1_RC_0304 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+CTCCACCAGA
+>BC_10_1_RC_0305 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CTCCAGGTAC
+>BC_10_1_RC_0306 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CTCCATAAGT
+>BC_10_1_RC_0307 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+CTCCGAATAT
+>BC_10_1_RC_0308 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CTCCGTCTGA
+>BC_10_1_RC_0309 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+CTCCTATTCT
+>BC_10_1_RC_0310 len=10 e=1 gc=4/10 rc_safe=1 sph=79
+CTCCTTAACA
+>BC_10_1_RC_0311 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+CTCGACTGCT
+>BC_10_1_RC_0312 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+CTCGCCACTT
+>BC_10_1_RC_0313 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+CTCGTTATCT
+>BC_10_1_RC_0314 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+CTCTAAGCGC
+>BC_10_1_RC_0315 len=10 e=1 gc=6/10 rc_safe=1 sph=87
+CTCTACCGTG
+>BC_10_1_RC_0316 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+CTCTTGGTCA
+>BC_10_1_RC_0317 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+CTGACGCGAT
+>BC_10_1_RC_0318 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+CTGCAAGCCT
+>BC_10_1_RC_0319 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CTGCCTGAGT
+>BC_10_1_RC_0320 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CTGCGTTGCT
+>BC_10_1_RC_0321 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CTGGATCACG
+>BC_10_1_RC_0322 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+CTGGTATGAA
+>BC_10_1_RC_0323 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+CTGGTGCGTA
+>BC_10_1_RC_0324 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CTGTTAATGC
+>BC_10_1_RC_0325 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+CTTAACGACA
+>BC_10_1_RC_0326 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+CTTACGCCTC
+>BC_10_1_RC_0327 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CTTACTGAAC
+>BC_10_1_RC_0328 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+CTTAGGACCG
+>BC_10_1_RC_0329 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+CTTAGGTAGA
+>BC_10_1_RC_0330 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CTTAGTGTTC
+>BC_10_1_RC_0331 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+CTTATCAGGA
+>BC_10_1_RC_0332 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+CTTCAATGGT
+>BC_10_1_RC_0333 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+CTTCATCGCA
+>BC_10_1_RC_0334 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+CTTCGGAGTA
+>BC_10_1_RC_0335 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+CTTCTCTCCA
+>BC_10_1_RC_0336 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+CTTGATATGC
+>BC_10_1_RC_0337 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+CTTGGTCTTG
+>BC_10_1_RC_0338 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+CTTGTGAGAA
+>BC_10_1_RC_0339 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GAACATCGGT
+>BC_10_1_RC_0340 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GAACCAGATT
+>BC_10_1_RC_0341 len=10 e=1 gc=5/10 rc_safe=1 sph=87
+GAACGTGACA
+>BC_10_1_RC_0342 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+GAACTGCTAT
+>BC_10_1_RC_0343 len=10 e=1 gc=4/10 rc_safe=1 sph=74
+GAACTTGGAA
+>BC_10_1_RC_0344 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GAAGATAACC
+>BC_10_1_RC_0345 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+GAAGCATTGT
+>BC_10_1_RC_0346 len=10 e=1 gc=6/10 rc_safe=1 sph=85
+GAAGCGAGAG
+>BC_10_1_RC_0347 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+GAATAACGGA
+>BC_10_1_RC_0348 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+GAATACCAGT
+>BC_10_1_RC_0349 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GAATACGCCT
+>BC_10_1_RC_0350 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GAATCCACCG
+>BC_10_1_RC_0351 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GAATGGTGAA
+>BC_10_1_RC_0352 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+GAATGTTGTC
+>BC_10_1_RC_0353 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GAATTAGTGG
+>BC_10_1_RC_0354 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GACACCGAAT
+>BC_10_1_RC_0355 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+GACACGCAGT
+>BC_10_1_RC_0356 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+GACAGACTCC
+>BC_10_1_RC_0357 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GACCGTAATG
+>BC_10_1_RC_0358 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+GACGAATATC
+>BC_10_1_RC_0359 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GACGCCTGTA
+>BC_10_1_RC_0360 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GACTTGAGGT
+>BC_10_1_RC_0361 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+GAGACAAGAA
+>BC_10_1_RC_0362 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+GAGAGATCAT
+>BC_10_1_RC_0363 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+GAGAGCTTCC
+>BC_10_1_RC_0364 len=10 e=1 gc=4/10 rc_safe=1 sph=91
+GAGATACTGT
+>BC_10_1_RC_0365 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GAGCCAGTGA
+>BC_10_1_RC_0366 len=10 e=1 gc=5/10 rc_safe=1 sph=83
+GAGCCATTCT
+>BC_10_1_RC_0367 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GAGGAATCTT
+>BC_10_1_RC_0368 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GAGGAATGAA
+>BC_10_1_RC_0369 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+GAGTAAGTGT
+>BC_10_1_RC_0370 len=10 e=1 gc=4/10 rc_safe=1 sph=91
+GAGTCTATGT
+>BC_10_1_RC_0371 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GAGTTCTGGA
+>BC_10_1_RC_0372 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GATCCGTTGC
+>BC_10_1_RC_0373 len=10 e=1 gc=5/10 rc_safe=1 sph=92
+GATCGACTGA
+>BC_10_1_RC_0374 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GATCGCAGGT
+>BC_10_1_RC_0375 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+GATCTCCTGG
+>BC_10_1_RC_0376 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GATGACACCG
+>BC_10_1_RC_0377 len=10 e=1 gc=6/10 rc_safe=1 sph=90
+GATGTACGCG
+>BC_10_1_RC_0378 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+GATGTCCTTA
+>BC_10_1_RC_0379 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GATTCGCCGT
+>BC_10_1_RC_0380 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+GATTGCTCAT
+>BC_10_1_RC_0381 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GCAACTCACT
+>BC_10_1_RC_0382 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+GCAAGTGAAT
+>BC_10_1_RC_0383 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+GCAATAGCAT
+>BC_10_1_RC_0384 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GCACCATGAC
+>BC_10_1_RC_0385 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+GCACGTATTA
+>BC_10_1_RC_0386 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+GCAGATGTAA
+>BC_10_1_RC_0387 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GCAGCCAACT
+>BC_10_1_RC_0388 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+GCATGAACTT
+>BC_10_1_RC_0389 len=10 e=1 gc=5/10 rc_safe=1 sph=86
+GCATGATAGG
+>BC_10_1_RC_0390 len=10 e=1 gc=4/10 rc_safe=1 sph=79
+GCCAACTTAT
+>BC_10_1_RC_0391 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GCCAATAGTT
+>BC_10_1_RC_0392 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+GCCACATCTC
+>BC_10_1_RC_0393 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GCCACTCAAG
+>BC_10_1_RC_0394 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GCCATCCTTC
+>BC_10_1_RC_0395 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GCCGAGTCTA
+>BC_10_1_RC_0396 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+GCCGATATGG
+>BC_10_1_RC_0397 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+GCCGGACATT
+>BC_10_1_RC_0398 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GCCGTTCTTG
+>BC_10_1_RC_0399 len=10 e=1 gc=6/10 rc_safe=1 sph=79
+GCCTAACCTC
+>BC_10_1_RC_0400 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+GCCTAAGAAT
+>BC_10_1_RC_0401 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GCCTACACAG
+>BC_10_1_RC_0402 len=10 e=1 gc=6/10 rc_safe=1 sph=87
+GCCTGCTAGA
+>BC_10_1_RC_0403 len=10 e=1 gc=5/10 rc_safe=1 sph=79
+GCCTGGTTAT
+>BC_10_1_RC_0404 len=10 e=1 gc=4/10 rc_safe=1 sph=79
+GCCTTCAATA
+>BC_10_1_RC_0405 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GCCTTGTCCT
+>BC_10_1_RC_0406 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GCGAATCTGA
+>BC_10_1_RC_0407 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GCGCAAGTCA
+>BC_10_1_RC_0408 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+GCGCAGACTA
+>BC_10_1_RC_0409 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+GCGCCTAATT
+>BC_10_1_RC_0410 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GCGGAACCAT
+>BC_10_1_RC_0411 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GCGGTACACT
+>BC_10_1_RC_0412 len=10 e=1 gc=6/10 rc_safe=1 sph=87
+GCGTGGATCT
+>BC_10_1_RC_0413 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+GCTAACACGG
+>BC_10_1_RC_0414 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+GCTACTGCTG
+>BC_10_1_RC_0415 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GCTCGACCTA
+>BC_10_1_RC_0416 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+GCTCGGTCAA
+>BC_10_1_RC_0417 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+GCTGATCGTC
+>BC_10_1_RC_0418 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+GCTGATTACT
+>BC_10_1_RC_0419 len=10 e=1 gc=5/10 rc_safe=1 sph=87
+GCTGTGAAGA
+>BC_10_1_RC_0420 len=10 e=1 gc=4/10 rc_safe=1 sph=74
+GCTTAATTCC
+>BC_10_1_RC_0421 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+GCTTAGAACA
+>BC_10_1_RC_0422 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+GGAACAATGG
+>BC_10_1_RC_0423 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+GGAAGAACAC
+>BC_10_1_RC_0424 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+GGAAGTTGCA
+>BC_10_1_RC_0425 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GGAATCGCTA
+>BC_10_1_RC_0426 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GGACAATCAA
+>BC_10_1_RC_0427 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+GGACCTCATT
+>BC_10_1_RC_0428 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+GGACCTTGTG
+>BC_10_1_RC_0429 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+GGACGGTTAA
+>BC_10_1_RC_0430 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+GGACTAGGTG
+>BC_10_1_RC_0431 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GGACTGTAGC
+>BC_10_1_RC_0432 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+GGACTTCACA
+>BC_10_1_RC_0433 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+GGAGCACCAA
+>BC_10_1_RC_0434 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+GGAGCCTTAA
+>BC_10_1_RC_0435 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GGAGTTAGAA
+>BC_10_1_RC_0436 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+GGATAAGACC
+>BC_10_1_RC_0437 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GGATACCTCG
+>BC_10_1_RC_0438 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GGATCATGCT
+>BC_10_1_RC_0439 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+GGATGGAACC
+>BC_10_1_RC_0440 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GGATTACGTT
+>BC_10_1_RC_0441 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+GGATTGGAGG
+>BC_10_1_RC_0442 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GGTAACACAA
+>BC_10_1_RC_0443 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+GGTAAGAAGG
+>BC_10_1_RC_0444 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+GGTACTAGCC
+>BC_10_1_RC_0445 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GGTAGGTCCA
+>BC_10_1_RC_0446 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+GGTATGAGTT
+>BC_10_1_RC_0447 len=10 e=1 gc=4/10 rc_safe=1 sph=74
+GGTATTCCTT
+>BC_10_1_RC_0448 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GGTCACATGC
+>BC_10_1_RC_0449 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GGTCACTTAA
+>BC_10_1_RC_0450 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+GGTCAGGATT
+>BC_10_1_RC_0451 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+GGTCCAACAA
+>BC_10_1_RC_0452 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+GGTCCTTCTT
+>BC_10_1_RC_0453 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GGTCGCCAAT
+>BC_10_1_RC_0454 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GGTCTGTTAC
+>BC_10_1_RC_0455 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GGTGAGCCAT
+>BC_10_1_RC_0456 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+GGTGCCTAGA
+>BC_10_1_RC_0457 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+GGTGGACAGA
+>BC_10_1_RC_0458 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+GGTGTAATGA
+>BC_10_1_RC_0459 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GGTGTTCCGA
+>BC_10_1_RC_0460 len=10 e=1 gc=4/10 rc_safe=1 sph=70
+GGTTAAGGTT
+>BC_10_1_RC_0461 len=10 e=1 gc=6/10 rc_safe=1 sph=81
+GGTTCGAGAG
+>BC_10_1_RC_0462 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+GGTTCTACTA
+>BC_10_1_RC_0463 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GTAACTGTGC
+>BC_10_1_RC_0464 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GTAAGCGCCT
+>BC_10_1_RC_0465 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+GTAAGGAACT
+>BC_10_1_RC_0466 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GTACCAATGC
+>BC_10_1_RC_0467 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GTACCGACGT
+>BC_10_1_RC_0468 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+GTACCGCCAA
+>BC_10_1_RC_0469 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+GTACCTCCTC
+>BC_10_1_RC_0470 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+GTACGATTGA
+>BC_10_1_RC_0471 len=10 e=1 gc=4/10 rc_safe=1 sph=91
+GTACGTCATA
+>BC_10_1_RC_0472 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+GTACGTGTCC
+>BC_10_1_RC_0473 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+GTACTAAGGA
+>BC_10_1_RC_0474 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+GTACTCGTTA
+>BC_10_1_RC_0475 len=10 e=1 gc=6/10 rc_safe=1 sph=91
+GTAGTGAGCG
+>BC_10_1_RC_0476 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+GTATAGGTTG
+>BC_10_1_RC_0477 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GTATCCGGTC
+>BC_10_1_RC_0478 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GTATTCAACC
+>BC_10_1_RC_0479 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+GTATTCATGG
+>BC_10_1_RC_0480 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GTCAATTACC
+>BC_10_1_RC_0481 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GTCACAGGAT
+>BC_10_1_RC_0482 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+GTCACCTGTT
+>BC_10_1_RC_0483 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+GTCAGTGGAA
+>BC_10_1_RC_0484 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GTCCAGCCTA
+>BC_10_1_RC_0485 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GTCGGTGTGT
+>BC_10_1_RC_0486 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+GTCTACGCCA
+>BC_10_1_RC_0487 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GTCTTAGCTG
+>BC_10_1_RC_0488 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GTCTTGTACG
+>BC_10_1_RC_0489 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GTGAATGCCG
+>BC_10_1_RC_0490 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GTGCCAAGGT
+>BC_10_1_RC_0491 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GTGCCGAACT
+>BC_10_1_RC_0492 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GTGCCTCTTA
+>BC_10_1_RC_0493 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GTGGAACGGT
+>BC_10_1_RC_0494 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+GTGGAGGATC
+>BC_10_1_RC_0495 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GTGGTTACAA
+>BC_10_1_RC_0496 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+GTGGTTGGTC
+>BC_10_1_RC_0497 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+GTGTAGTTCA
+>BC_10_1_RC_0498 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GTGTCAAGCA
+>BC_10_1_RC_0499 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+GTGTCCAATT
+>BC_10_1_RC_0500 len=10 e=1 gc=6/10 rc_safe=1 sph=91
+GTGTCTCGTG
+>BC_10_1_RC_0501 len=10 e=1 gc=6/10 rc_safe=1 sph=91
+GTGTGCGTCT
+>BC_10_1_RC_0502 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+GTGTGGATGG
+>BC_10_1_RC_0503 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+GTGTGGTAAC
+>BC_10_1_RC_0504 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+GTTAAGATCG
+>BC_10_1_RC_0505 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+GTTAGCTCTT
+>BC_10_1_RC_0506 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+GTTATTGCCA
+>BC_10_1_RC_0507 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GTTGCTAGTC
+>BC_10_1_RC_0508 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+GTTGTCACTG
+>BC_10_1_RC_0509 len=10 e=1 gc=5/10 rc_safe=1 sph=76
+TAACCGGAAG
+>BC_10_1_RC_0510 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TAAGACAGAC
+>BC_10_1_RC_0511 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+TAAGCCGATA
+>BC_10_1_RC_0512 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TAAGCGCAGC
+>BC_10_1_RC_0513 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+TAAGCTAGTG
+>BC_10_1_RC_0514 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+TAAGTCCAAC
+>BC_10_1_RC_0515 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TAATAGCGAC
+>BC_10_1_RC_0516 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+TAATGGTCCT
+>BC_10_1_RC_0517 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TAATGTAGCC
+>BC_10_1_RC_0518 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+TAATTGCGGT
+>BC_10_1_RC_0519 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TACACAACTG
+>BC_10_1_RC_0520 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TACACCTACG
+>BC_10_1_RC_0521 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+TACATCATCG
+>BC_10_1_RC_0522 len=10 e=1 gc=5/10 rc_safe=1 sph=87
+TACATGCCAC
+>BC_10_1_RC_0523 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TACCGTGCAT
+>BC_10_1_RC_0524 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TACGAACATG
+>BC_10_1_RC_0525 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TACGCGGATG
+>BC_10_1_RC_0526 len=10 e=1 gc=5/10 rc_safe=1 sph=92
+TACGTGAGTC
+>BC_10_1_RC_0527 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TACTGACTTC
+>BC_10_1_RC_0528 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TAGAACAACG
+>BC_10_1_RC_0529 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TAGACAGGTA
+>BC_10_1_RC_0530 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TAGAGAATGC
+>BC_10_1_RC_0531 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TAGAGCGTTA
+>BC_10_1_RC_0532 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TAGATGACCT
+>BC_10_1_RC_0533 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+TAGATTGGTG
+>BC_10_1_RC_0534 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TAGCACTTAG
+>BC_10_1_RC_0535 len=10 e=1 gc=4/10 rc_safe=1 sph=90
+TAGCATACAC
+>BC_10_1_RC_0536 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TAGCCACCGA
+>BC_10_1_RC_0537 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TAGCGCGAAC
+>BC_10_1_RC_0538 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+TAGGTACTCT
+>BC_10_1_RC_0539 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+TAGTCAAGAG
+>BC_10_1_RC_0540 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TAGTGGTACG
+>BC_10_1_RC_0541 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+TAGTTAAGCC
+>BC_10_1_RC_0542 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+TATAGCCGCC
+>BC_10_1_RC_0543 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TATAGGAGAC
+>BC_10_1_RC_0544 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TATCCAGCAG
+>BC_10_1_RC_0545 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TATCGCCATG
+>BC_10_1_RC_0546 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TATCGTTCTG
+>BC_10_1_RC_0547 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TATGTTCACG
+>BC_10_1_RC_0548 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TATTCCGTGA
+>BC_10_1_RC_0549 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+TATTGCTCCG
+>BC_10_1_RC_0550 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TATTGGACTG
+>BC_10_1_RC_0551 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TCAACACTCG
+>BC_10_1_RC_0552 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+TCAACCAACG
+>BC_10_1_RC_0553 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+TCAAGGAAGC
+>BC_10_1_RC_0554 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TCAATCCATG
+>BC_10_1_RC_0555 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+TCACACAGTA
+>BC_10_1_RC_0556 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TCACCAGCCA
+>BC_10_1_RC_0557 len=10 e=1 gc=6/10 rc_safe=1 sph=91
+TCACTGCGAG
+>BC_10_1_RC_0558 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+TCAGTATGCA
+>BC_10_1_RC_0559 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TCATCCGACT
+>BC_10_1_RC_0560 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TCATTCGTTG
+>BC_10_1_RC_0561 len=10 e=1 gc=5/10 rc_safe=1 sph=83
+TCCAACGTCT
+>BC_10_1_RC_0562 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TCCAATAGAG
+>BC_10_1_RC_0563 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TCCACTATCA
+>BC_10_1_RC_0564 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TCCAGAGTGA
+>BC_10_1_RC_0565 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+TCCGAACGAG
+>BC_10_1_RC_0566 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+TCCGACAATG
+>BC_10_1_RC_0567 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TCCGATGCGT
+>BC_10_1_RC_0568 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TCCGCACTTC
+>BC_10_1_RC_0569 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+TCCGCTAACC
+>BC_10_1_RC_0570 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+TCCGTAGAAG
+>BC_10_1_RC_0571 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+TCCTAAGCCG
+>BC_10_1_RC_0572 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+TCCTCGGTGT
+>BC_10_1_RC_0573 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+TCCTCTTCCG
+>BC_10_1_RC_0574 len=10 e=1 gc=6/10 rc_safe=1 sph=86
+TCGAGAGACC
+>BC_10_1_RC_0575 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TCGAGTTCCG
+>BC_10_1_RC_0576 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+TCGATAGCTT
+>BC_10_1_RC_0577 len=10 e=1 gc=5/10 rc_safe=1 sph=86
+TCGATCCTCT
+>BC_10_1_RC_0578 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+TCGCAAGGAG
+>BC_10_1_RC_0579 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+TCGCCATACC
+>BC_10_1_RC_0580 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TCGCCTGAAG
+>BC_10_1_RC_0581 len=10 e=1 gc=6/10 rc_safe=1 sph=87
+TCGCTTACGC
+>BC_10_1_RC_0582 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+TCGGATCTAT
+>BC_10_1_RC_0583 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TCGTAATAGG
+>BC_10_1_RC_0584 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TCGTCTAATC
+>BC_10_1_RC_0585 len=10 e=1 gc=6/10 rc_safe=1 sph=92
+TCGTGCAGCT
+>BC_10_1_RC_0586 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+TCGTTGTGCC
+>BC_10_1_RC_0587 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TCTAATACCG
+>BC_10_1_RC_0588 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TCTAGTTGTC
+>BC_10_1_RC_0589 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TCTCATGGAC
+>BC_10_1_RC_0590 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TCTCGGTCCT
+>BC_10_1_RC_0591 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TCTCTAGGTT
+>BC_10_1_RC_0592 len=10 e=1 gc=5/10 rc_safe=1 sph=92
+TCTCTCTAGC
+>BC_10_1_RC_0593 len=10 e=1 gc=5/10 rc_safe=1 sph=82
+TCTGAGCCTT
+>BC_10_1_RC_0594 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TCTGAGGTGC
+>BC_10_1_RC_0595 len=10 e=1 gc=5/10 rc_safe=1 sph=86
+TCTGATCTGG
+>BC_10_1_RC_0596 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TCTGCGTAAT
+>BC_10_1_RC_0597 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TCTTACGTCG
+>BC_10_1_RC_0598 len=10 e=1 gc=5/10 rc_safe=1 sph=83
+TCTTGCCTGT
+>BC_10_1_RC_0599 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+TCTTGGAATC
+>BC_10_1_RC_0600 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+TGAACAGTCT
+>BC_10_1_RC_0601 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TGAATCTCGT
+>BC_10_1_RC_0602 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TGACAGAACG
+>BC_10_1_RC_0603 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TGACGGACTG
+>BC_10_1_RC_0604 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TGAGCCTGAC
+>BC_10_1_RC_0605 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TGAGGATAGT
+>BC_10_1_RC_0606 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TGATAAGGTC
+>BC_10_1_RC_0607 len=10 e=1 gc=6/10 rc_safe=1 sph=90
+TGATGAGCGC
+>BC_10_1_RC_0608 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+TGCAATCGCC
+>BC_10_1_RC_0609 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TGCAGAGGTC
+>BC_10_1_RC_0610 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TGCAGTTACG
+>BC_10_1_RC_0611 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+TGCCAACACC
+>BC_10_1_RC_0612 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TGCCAGGATG
+>BC_10_1_RC_0613 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TGCCGTCAAC
+>BC_10_1_RC_0614 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TGCCGTGGTA
+>BC_10_1_RC_0615 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TGCCTGTTCG
+>BC_10_1_RC_0616 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TGCGAATTAG
+>BC_10_1_RC_0617 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TGCTAACGAT
+>BC_10_1_RC_0618 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TGCTCGGAAC
+>BC_10_1_RC_0619 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TGCTTCGTGC
+>BC_10_1_RC_0620 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TGCTTCTATC
+>BC_10_1_RC_0621 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TGGAAGCGAC
+>BC_10_1_RC_0622 len=10 e=1 gc=6/10 rc_safe=1 sph=80
+TGGAGGTGGA
+>BC_10_1_RC_0623 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TGGAGTGCCT
+>BC_10_1_RC_0624 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+TGGTAGCAAG
+>BC_10_1_RC_0625 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+TGGTTATCCG
+>BC_10_1_RC_0626 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+TGGTTGCGAT
+>BC_10_1_RC_0627 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TGTATCGAAC
+>BC_10_1_RC_0628 len=10 e=1 gc=4/10 rc_safe=1 sph=86
+TGTCAATGTG
+>BC_10_1_RC_0629 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TGTCAGCCAG
+>BC_10_1_RC_0630 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TGTCCATCAT
+>BC_10_1_RC_0631 len=10 e=1 gc=6/10 rc_safe=1 sph=88
+TGTCGCTGGA
+>BC_10_1_RC_0632 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TGTCTTCACT
+>BC_10_1_RC_0633 len=10 e=1 gc=4/10 rc_safe=1 sph=92
+TGTGACTATC
+>BC_10_1_RC_0634 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TGTGCCTTGC
+>BC_10_1_RC_0635 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+TGTGGTCAGG
+>BC_10_1_RC_0636 len=10 e=1 gc=5/10 rc_safe=1 sph=92
+TGTGTCGCAT
+>BC_10_1_RC_0637 len=10 e=1 gc=5/10 rc_safe=1 sph=88
+TGTGTGTGGT
+>BC_10_1_RC_0638 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TGTTACGACT
+>BC_10_1_RC_0639 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+TGTTCTCTGT
+>BC_10_1_RC_0640 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TGTTGCCGCT
+>BC_10_1_RC_0641 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+TTAACAGTGG
+>BC_10_1_RC_0642 len=10 e=1 gc=5/10 rc_safe=1 sph=80
+TTAAGCCACG
+>BC_10_1_RC_0643 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+TTAATGCAGG
+>BC_10_1_RC_0644 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TTACACGATC
+>BC_10_1_RC_0645 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+TTACCGGACC
+>BC_10_1_RC_0646 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+TTACCTCGAA
+>BC_10_1_RC_0647 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TTACTCCACT
+>BC_10_1_RC_0648 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+TTACTTCCGG
+>BC_10_1_RC_0649 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+TTAGAACGCC
+>BC_10_1_RC_0650 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TTAGTATCGG
+>BC_10_1_RC_0651 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+TTAGTCCTGG
+>BC_10_1_RC_0652 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TTATAGACGG
+>BC_10_1_RC_0653 len=10 e=1 gc=4/10 rc_safe=1 sph=87
+TTATCGTCAC
+>BC_10_1_RC_0654 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TTATGATGCC
+>BC_10_1_RC_0655 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TTATGCCTAG
+>BC_10_1_RC_0656 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+TTATGCGCGG
+>BC_10_1_RC_0657 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TTCACATAGG
+>BC_10_1_RC_0658 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+TTCACCGTAA
+>BC_10_1_RC_0659 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TTCAGACGTT
+>BC_10_1_RC_0660 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+TTCAGCTCGG
+>BC_10_1_RC_0661 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+TTCAGGAGCC
+>BC_10_1_RC_0662 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TTCAGTGCTT
+>BC_10_1_RC_0663 len=10 e=1 gc=6/10 rc_safe=1 sph=82
+TTCCGCTGTG
+>BC_10_1_RC_0664 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+TTCCTAGTGG
+>BC_10_1_RC_0665 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TTCCTGCACG
+>BC_10_1_RC_0666 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+TTCCTGGTCC
+>BC_10_1_RC_0667 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+TTCCTTCGCC
+>BC_10_1_RC_0668 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TTCGACTCAA
+>BC_10_1_RC_0669 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+TTCGCAATCT
+>BC_10_1_RC_0670 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TTCGCCACAG
+>BC_10_1_RC_0671 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+TTCGGTATGG
+>BC_10_1_RC_0672 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+TTCGTGCCAA
+>BC_10_1_RC_0673 len=10 e=1 gc=5/10 rc_safe=1 sph=84
+TTCTCCGATC
+>BC_10_1_RC_0674 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+TTCTCCTGCC
+>BC_10_1_RC_0675 len=10 e=1 gc=6/10 rc_safe=1 sph=83
+TTCTGACCGC
+>BC_10_1_RC_0676 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TTCTGCATAC
+>BC_10_1_RC_0677 len=10 e=1 gc=5/10 rc_safe=1 sph=78
+TTCTGCGGTT
+>BC_10_1_RC_0678 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+TTGAATCGTG
+>BC_10_1_RC_0679 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+TTGAGGAGTT
+>BC_10_1_RC_0680 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+TTGATCCGCC
+>BC_10_1_RC_0681 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+TTGATGTTGG
+>BC_10_1_RC_0682 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+TTGCACCTGG
+>BC_10_1_RC_0683 len=10 e=1 gc=5/10 rc_safe=1 sph=83
+TTGCAGGTCT
+>BC_10_1_RC_0684 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+TTGCCAGTAA
+>BC_10_1_RC_0685 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+TTGCCATCGG
+>BC_10_1_RC_0686 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+TTGCCTCTCC
+>BC_10_1_RC_0687 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+TTGCCTTATG
+>BC_10_1_RC_0688 len=10 e=1 gc=6/10 rc_safe=1 sph=74
+TTGCGGAAGG
+>BC_10_1_RC_0689 len=10 e=1 gc=4/10 rc_safe=1 sph=83
+TTGCTTCAGA
+>BC_10_1_RC_0690 len=10 e=1 gc=6/10 rc_safe=1 sph=84
+TTGGAGCGCA
+>BC_10_1_RC_0691 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TTGGTCATAC
+>BC_10_1_RC_0692 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+TTGGTCCGTT
+>BC_10_1_RC_0693 len=10 e=1 gc=6/10 rc_safe=1 sph=78
+TTGGTGACGG
+>BC_10_1_RC_0694 len=10 e=1 gc=5/10 rc_safe=1 sph=74
+TTGGTTGTGG
+>BC_10_1_RC_0695 len=10 e=1 gc=4/10 rc_safe=1 sph=78
+TTGTAAGTGG
+>BC_10_1_RC_0696 len=10 e=1 gc=4/10 rc_safe=1 sph=82
+TTGTACGCTT
+>BC_10_1_RC_0697 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TTGTCGTAGT
+>BC_10_1_RC_0698 len=10 e=1 gc=4/10 rc_safe=1 sph=88
+TTGTGCTGAT
+>BC_10_1_RC_0699 len=10 e=1 gc=4/10 rc_safe=1 sph=84
+TTGTTAGCGT
+>BC_10_1_RC_0700 len=10 e=1 gc=4/10 rc_safe=1 sph=80
+TTGTTCCATG
