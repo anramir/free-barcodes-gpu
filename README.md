@@ -1,5 +1,7 @@
 # free-barcodes-gpu
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25399067.svg)](https://doi.org/10.5281/zenodo.25399067)
+
 **Volume-Aware GPU Set-Packing for Indel-Correcting and Bidirectional Nanopore DNA Sequencing Barcodes**
 
 Author: **Andrés Ramírez Martín** (Independent Researcher, Spain — `andresrm88@gmail.com`)
